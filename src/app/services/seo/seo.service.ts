@@ -121,7 +121,7 @@ export class SeoService {
           '@id': `${SITE.url}#website`,
           url: SITE.url,
           name: `${SITE.name} | Portfolio`,
-          inLanguage: ['en', 'es', 'ar'],
+          inLanguage: ['en', 'hi'],
           publisher: { '@id': `${SITE.url}#person` },
         },
         {

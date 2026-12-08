@@ -1,0 +1,22 @@
+<!-- What I offer -->
+<section class="section services" id="services">
+  <div class="container">
+    <div class="section-box">
+      <div data-aos="fade-up" data-aos-duration="1000">
+        <h2 class="section-title">
+          <span class="n-section-title">04.</span> {{ "Services.Title" | translate }}
+        </h2>
+        <p class="services-intro">{{ "Services.Intro" | translate }}</p>
+      </div>
+
+      <div class="services-grid">
+        @for (service of "Services.Items" | translate; track service.Title) {
+          <article class="service-card" data-aos="fade-up" data-aos-duration="800">
+            <h3 class="service-name">{{ service.Title }}</h3>
+            <p class="service-description">{{ service.Description }}</p>
+          </article>
+        }
+      </div>
+    </div>
+  </div>
+</section>

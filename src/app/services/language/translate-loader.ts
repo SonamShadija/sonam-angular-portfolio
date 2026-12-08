@@ -10,8 +10,7 @@ import en from '../../../assets/i18n/en.json';
 export class LazyTranslateLoader implements TranslateLoader {
   getTranslation(lang: string): Observable<any> {
     switch (lang) {
-      case 'es': return from(import('../../../assets/i18n/es.json').then(m => m.default));
-      case 'ar': return from(import('../../../assets/i18n/ar.json').then(m => m.default));
+      case 'hi': return from(import('../../../assets/i18n/hi.json').then(m => m.default));
       default: return of(en);
     }
   }

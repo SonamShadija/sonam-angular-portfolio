@@ -4,6 +4,7 @@
   "Header.Item3": "Work",
   "Header.Item4": "Credentials",
   "Header.Item5": "Contact",
+  "Header.Services": "Services",
   "Header.ThemeToggle": "Dark theme",
   "Banner.Pretitle": "Hi, my name is",
   "Banner.Tagline": "I configure contract systems that teams actually use.",
@@ -179,6 +180,34 @@
       ]
     }
   ],
+  "Services.Title": "How I Can Help",
+  "Services.Intro": "Ways we can work together on your contract lifecycle management program.",
+  "Services.Items": [
+    {
+      "Title": "CLM Implementation",
+      "Description": "End-to-end delivery on Icertis: requirements, solution design, configuration, testing, go-live and post-go-live support."
+    },
+    {
+      "Title": "Legacy Contract Migration",
+      "Description": "Data mapping, migration validation, metadata verification and archiving so your existing contracts arrive clean and searchable."
+    },
+    {
+      "Title": "Production Support (L2/L3)",
+      "Description": "Incident and problem management, root-cause analysis and SLA-driven resolution across your CLM environment."
+    },
+    {
+      "Title": "Configuration & Enhancements",
+      "Description": "Templates, clause libraries, workflows, business rules and approval processes tuned to how your teams really work."
+    },
+    {
+      "Title": "Testing & Release Support",
+      "Description": "UAT, regression testing, release validation and upgrade testing to keep every change stable."
+    },
+    {
+      "Title": "Admin Training & Enablement",
+      "Description": "Hands-on training and knowledge base articles so your administrators can resolve configuration tickets on their own."
+    }
+  ],
   "Credentials.Title": "Education & Credentials",
   "Credentials.EducationLabel": "Education",
   "Credentials.Education": [
@@ -221,20 +250,8 @@
   "Contact.Title": "Let's Work Together",
   "Contact.Content": "If you have a CLM implementation, a migration or a support engagement in mind, or you just want to talk contracts, my inbox is open. I'll reply as soon as I can.",
   "Contact.Btn": "Say Hello",
+  "Contact.ResumeBtn": "Download Resume",
   "Contact.EmailLabel": "Email",
   "Contact.PhoneLabel": "Phone",
-  "Contact.LinkedInLabel": "LinkedIn",
-  "dxBall": {
-    "title": "DX Ball",
-    "startMessage": "Click to begin",
-    "gameOver": "Game over. Great run!",
-    "restartMessage": "Click to play again",
-    "continueMessage": "Click to continue",
-    "score": "Score: {{score}}",
-    "lives": "Lives: {{lives}}",
-    "pretitle": "Bonus round",
-    "heading": "Take a Quick Break",
-    "description": "A tiny tribute to the classic DX-Ball, rendered on HTML canvas. Move your mouse (or touch and drag) to steer the paddle and clear the wall.",
-    "restartButton": "Restart"
-  }
+  "Contact.LinkedInLabel": "LinkedIn"
 }

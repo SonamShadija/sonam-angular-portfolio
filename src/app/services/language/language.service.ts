@@ -2,8 +2,8 @@ import { DOCUMENT, isPlatformBrowser } from '@angular/common';
 import { Inject, Injectable, PLATFORM_ID } from '@angular/core';
 import { TranslateService } from '@ngx-translate/core';
 
-export type Language = 'es' | 'en' | 'ar';
-const SUPPORTED: Language[] = ['en', 'es', 'ar'];
+export type Language = 'en' | 'hi';
+const SUPPORTED: Language[] = ['en', 'hi'];
 const STORAGE_KEY = 'lang';
 
 @Injectable({

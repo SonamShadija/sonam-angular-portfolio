@@ -53,12 +53,18 @@ export class HeaderComponent implements OnInit {
     },
     {
       number: '04.',
+      translationKey: 'Header.Services',
+      scrollTarget: 'services',
+      analyticsEvent: 'click_services'
+    },
+    {
+      number: '05.',
       translationKey: 'Header.Item4',
       scrollTarget: 'credentials',
       analyticsEvent: 'click_credentials'
     },
     {
-      number: '05.',
+      number: '06.',
       translationKey: 'Header.Item5',
       scrollTarget: 'contact',
       analyticsEvent: 'click_contact'
@@ -67,22 +73,16 @@ export class HeaderComponent implements OnInit {
 
   languages: Language[] = [
     {
-      code: 'es',
-      name: 'Español',
-      code2: 'ES',
-      alt: 'Español'
-    },
-    {
       code: 'en',
       name: 'English',
       code2: 'EN',
       alt: 'English'
     },
     {
-      code: 'ar',
-      name: 'العربية',
-      code2: 'AR',
-      alt: 'العربية'
+      code: 'hi',
+      name: 'हिन्दी',
+      code2: 'HI',
+      alt: 'हिन्दी'
     }
   ];
   currentLanguage: Language;

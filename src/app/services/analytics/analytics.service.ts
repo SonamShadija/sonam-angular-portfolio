@@ -13,7 +13,7 @@ declare global {
 /** Sections observed for section_view / dwell: [selector, label]. */
 const SECTIONS: ReadonlyArray<readonly [string, string]> = [
   ['section.banner', 'banner'], ['#about', 'about'], ['#jobs', 'experience'],
-  ['#proyects', 'projects'], ['app-dx-ball', 'game'], ['#contact', 'contact'],
+  ['#proyects', 'projects'], ['#services', 'services'],['#contact', 'contact'],
 ];
 const SCROLL_STEPS = [25, 50, 75, 90, 100];
 const MAX_ERRORS = 5;

@@ -12,6 +12,7 @@ import { CredentialsComponent } from './credentials/credentials.component';
 import { HomeComponent } from './home.component';
 import { JobsComponent } from './jobs/jobs.component';
 import { ProjectsComponent } from './projects/projects.component';
+import { ServicesComponent } from './services/services.component';
 
 
 @NgModule({
@@ -21,6 +22,7 @@ import { ProjectsComponent } from './projects/projects.component';
     AboutComponent,
     JobsComponent,
     ProjectsComponent,
+    ServicesComponent,
     CredentialsComponent,
     ContactComponent
   ],

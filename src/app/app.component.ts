@@ -9,7 +9,7 @@ import { SeoService } from './services/seo/seo.service';
   styleUrls: ['./app.component.scss']
 })
 export class AppComponent implements OnInit {
-  title = 'chiragjain-portfolio';
+  title = 'sonam-shadija-portfolio';
 
   constructor(
     private seo: SeoService,

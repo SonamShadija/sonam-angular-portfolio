@@ -6,7 +6,7 @@
     max-width: 1000px;
     text-align: center;
     margin: 0 auto;
-    height: 50vh;
+    min-height: 50vh;
     display: table;
 
     .container{
@@ -35,6 +35,33 @@
         margin: auto;
         width: fit-content;
     }
+    .contact-details {
+        list-style: none;
+        padding: 0;
+        margin: 40px 0 0;
+        font-family: $CodeFont;
+        font-size: 14px;
+        color: $Slate;
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        .contact-label {
+            color: $Green;
+            margin-right: 8px;
+        }
+
+        a {
+            color: $LightestSlate;
+            text-decoration: none;
+
+            &:hover {
+                color: $Green;
+            }
+        }
+    }
+
     .contact-pre-title{
         position: relative;
         display: -webkit-box;

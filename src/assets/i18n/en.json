@@ -2,227 +2,228 @@
   "Header.Item1": "About Me",
   "Header.Item2": "Experience",
   "Header.Item3": "Work",
-  "Header.Item4": "Contact",
-  "Header.cvBtn": "Resume",
-  "Header.cvName": "resume.pdf",
+  "Header.Item4": "Credentials",
+  "Header.Item5": "Contact",
+  "Header.ThemeToggle": "Dark theme",
   "Banner.Pretitle": "Hi, my name is",
-  "Banner.Description": "I specialize in building web applications end to end: <span class='underline'>Angular</span> on the frontend, <span class='underline'>Node.js</span> on the backend and the database behind them. Over <span class='underline'>%YEARS%+ years</span> I've built platforms that fintech and healthtech teams rely on every day.",
+  "Banner.Tagline": "I configure contract systems that teams actually use.",
+  "Banner.Description": "I'm a Senior CLM Functional Consultant with <span class='underline'>%YEARS%+ years</span> in Contract Lifecycle Management. I've spent most of that time on <span class='underline'>Icertis</span>: gathering requirements, configuring workflows and templates, migrating legacy contracts, and keeping production running for clients.",
   "Banner.ActionBtn": "Get In Touch",
   "AboutMe.Title": "About Me",
   "AboutMe.Paragraphs": [
-    "I'm a full-stack software engineer, and after <span class='underline'>%YEARS%+ years</span> I still get a kick out of taking a messy business problem and making it feel simple on screen. Today I'm an <span class='underline'>Assistant Vice President at Delta Capita</span>, working on software for the financial-services industry.",
-    "Before that I spent close to five years at CareMonitor running frontend engineering for healthcare platforms that patients and clinicians relied on. The UI team grew from 3 to 8 engineers along the way, and together we shipped <span class='underline'>Telehealth</span>, <span class='underline'>e-Prescribing</span> and <span class='underline'>Scheduling</span> products used by 15K+ people.",
-    "I care most about the parts of software people only notice when they break, like a page that drags or a form a screen reader can't get through. I also like mentoring, and code reviews where both sides walk away knowing something new. Outside work I build websites for small businesses and keep a few side projects going.",
-    "Technologies I work with regularly:"
+    "Contracts are where a business promises things to other people, and I like making that process easier to run. I deliver CLM implementations end to end: <span class='underline'>requirements gathering, solution design, configuration, testing, deployment support and post-go-live assistance</span>.",
+    "On the configuration side I work with contract templates, clause management, workflows, business rules, metadata, approval processes and role-based access. I've also worked with Icertis AI/ML capabilities, legacy contract data migration and contract archiving.",
+    "Clients rely on me for production support too. I handle incidents, root-cause analysis and SLA adherence, and I coordinate across teams to get issues closed. I also train people: I taught <span class='underline'>six client administrators</span> to resolve configuration tickets on their own and wrote <span class='underline'>10+ knowledge base articles</span> along the way.",
+    "Technologies and areas I work with:"
   ],
   "AboutMe.technologies": [
-    "Angular",
-    "TypeScript",
-    "RxJS / NgRx",
-    "JavaScript",
-    "Node.js / NestJS",
-    "React",
-    "HTML & SCSS",
-    "Tailwind CSS",
-    "GraphQL",
-    "AWS",
-    "Nx Monorepos",
-    "CI / CD"
+    "Icertis CLM",
+    "Workflow Configuration",
+    "Clause Management",
+    "Business Rules",
+    "Metadata & Templates",
+    "Role Action Mapping",
+    "Legacy Data Migration",
+    "Azure Blob Storage",
+    "ICI Architecture",
+    "Jira & ServiceNow",
+    "SQL & MySQL",
+    "UAT & Regression Testing"
   ],
-  "Experience.Title": "Experience",
+  "Experience.Title": "Where I've Worked",
   "Experience.Jobs": [
     {
-      "Tab": "Delta Capita",
-      "Title": "Assistant Vice President",
-      "Date": "2025 - Present",
+      "Tab": "Assent",
+      "Title": "Consultant, Data & Integrations",
+      "Date": "Aug 2026 – Oct 2026 · Pune, India",
       "Description": [
-        "🏦 Own frontend delivery for capital-markets and regulatory-tech platforms used by global financial institutions.",
-        "🧭 Set the architecture for enterprise Angular apps: shared component libraries, state management and performance budgets.",
-        "🤝 Work with product owners and business analysts to turn financial workflows into screens people can use without training.",
-        "👥 Mentor engineers and keep quality up through code review standards, automated tests and CI/CD.",
-        "🤖 Introduce AI-assisted development where it speeds up delivery without weakening quality or security."
+        "Supported implementation and data-integration work: requirements gathering, data validation, integration coordination and contract data management.",
+        "Analyzed SPNs and Part Numbers to find duplicate records, data inconsistencies and mapping issues, keeping metadata accurate and reporting consistent.",
+        "Worked with clients and the Product, Engineering and Support teams to investigate data discrepancies, clarify business rules and track resolution in Jira.",
+        "Sent client updates, monitored SLA adherence, followed up on remediation and supported post-implementation handovers."
       ]
     },
     {
-      "Tab": "CareMonitor",
-      "Title": "Member of Technical staff",
-      "Date": "May 2020 - March 2025",
+      "Tab": "LTIMindtree",
+      "Title": "Software Engineer Specialist",
+      "Date": "Dec 2025 – Jul 2026 · Pune, India",
       "Description": [
-        "👨‍🏫 Led the frontend department as team lead, scaling the UI Engineering team from 3 to 8 through strategic hiring, mentorship and hands-on technical guidance.",
-        "🧑‍💼 Helped recruit the engineers who took the company from 5 to 40+ people.",
-        "🏥 Built healthcare apps including Telehealth, e-Prescribing and Scheduling with NSW government, growing to 15K+ users.",
-        "⚙️ Worked across Angular, RxJS, GraphQL and REST, with CI/CD keeping releases steady.",
-        "♿ Started the accessibility and UX work: shared docs, developer checklists and PR and release rules that supported ISO compliance.",
-        "🧠 Tightened how the remote team worked: structured task tracking and clear release notes."
+        "Built working knowledge of CLM processes, including contract workflows, business requirements and application functionality.",
+        "Supported application testing, debugging, issue analysis and implementation activities, focusing on functional validation and solution quality.",
+        "Gained hands-on exposure to Salesforce CRM configuration and customization, and to Revenue Cloud Advanced concepts such as product configuration, pricing and quote management."
       ]
     },
     {
-      "Tab": "Freelance",
-      "Title": "Full Stack Developer",
-      "Date": "Jan 2023 - feb 2023",
+      "Tab": "Icertis",
+      "Title": "Senior Functional Consultant",
+      "Date": "Jun 2020 – Dec 2025 · Pune, India",
       "Description": [
-        "🌐 Built a responsive PHP website for Jain Tour & Travels (jaintourandtravels.com) with Google Maps and sub-1-second loads using CDN-optimized images.",
-        "📨 Integrated SMS API services for real-time communication and booking confirmations.",
-        "🧩 Designed simple inquiry and booking forms that work on any device.",
-        "🚀 Handled hosting, configuration and performance tuning for the live site."
+        "Delivered functional implementation work across business requirements analysis, process design, Icertis CLM configuration, testing and deployment support.",
+        "Configured and supported contract templates, clause management, workflows, business rules, metadata and approval processes for client-specific needs.",
+        "Worked on Icertis AI/ML capabilities for intelligent contract management, contract analysis and automation of lifecycle processes.",
+        "Took part in legacy contract data migration: data mapping, migration validation, metadata verification and document checks.",
+        "Managed production support, enhancements and high-priority issues, with troubleshooting and root-cause analysis to meet SLAs.",
+        "Tracked incidents, tickets, defects and change requests in Jira and ServiceNow, and coordinated resolution with the relevant teams.",
+        "Supported UAT, regression testing, release validation and platform upgrade testing.",
+        "Trained six client administrators using a Crawl–Walk–Run approach and wrote 10+ knowledge base articles."
       ]
     },
     {
-      "Tab": "SalesTrendz",
-      "Title": "UI Developer",
-      "Date": "March 2019 - Jan 2020",
+      "Tab": "Censitive Creations",
+      "Title": "Web Developer",
+      "Date": "Dec 2019 – May 2020 · Pune, India",
       "Description": [
-        "🚀 Built maintainable Angular apps with components, services and a clean MVC structure.",
-        "⚡ Cut load times by 30% with targeted UI performance fixes.",
-        "🤝 Joined cross-team discussions and set up Git workflows including PR management and code reviews.",
-        "🧠 Picked things up fast in a startup, with exposure to real product problems and agile delivery.",
-        "🛠️ Integrated third-party APIs and tools like Google Maps and Sentry to enhance app functionality and monitor product reliability in production.",
-        "🧩 Worked with designers, backend and QA to ship UIs that were usable, fast and polished."
+        "Contributed to website development, maintenance and functional enhancements based on business requirements.",
+        "Implemented website updates and supported troubleshooting with relevant web technologies."
       ]
     },
     {
-      "Tab": "MIT Pune",
-      "Title": "UI Developer",
-      "Date": "Oct 2019 - dec 2019",
+      "Tab": "BR Web Solutions",
+      "Title": "Web Developer",
+      "Date": "May 2019 – Jun 2019 · Pune, India",
       "Description": [
-        "🧑‍💻 Developed Technocon Lakshya, the registration platform for MIT Pune's flagship event.",
-        "🔗 Integrated Townscript for ticketing and participant management.",
-        "🌐 Deployed the site on MIT's college server, so registration went 100% digital."
-      ]
-    },
-    {
-      "Tab": "Jabong.com",
-      "Title": "Customer Service Executive",
-      "Date": "May 2016 - Aug 2016",
-      "Description": [
-        "🤝 Helped customers quickly and kept communication clear.",
-        "🎓 Showed customers how the product worked so they got more out of it.",
-        "🛠️ Resolved complaints calmly and turned frustrating situations into good outcomes."
+        "Supported website design, development and maintenance using HTML, CSS and JavaScript.",
+        "Worked with teammates to improve site functionality, fix technical issues and improve the user experience.",
+        "Helped with frontend and backend troubleshooting and site updates."
       ]
     }
   ],
-  "FeatureProjects.Title": "Featured Work",
-  "FeatureProjects.Label": "Featured Project",
+  "FeatureProjects.Title": "Things I've Built & Delivered",
+  "FeatureProjects.Label": "Featured Delivery",
   "FeatureProjects.Projects": [
     {
-      "Title": "CM-UI",
-      "Description": "Developed a comprehensive web application at CareMonitor for Patient Management, Remote Monitoring, and Virtual Care. Built using <span class='underline'>Angular</span> and <span class='underline'>Node.js</span>, with support for <span class='underline'>WebSockets</span>, <span class='underline'>multiple third-party integrations</span>, and infrastructure fully managed on <span class='underline'>AWS</span>.",
-      "imgs": [
-        "assets/images/projects/cm-ui/1.webp",
-        "assets/images/projects/cm-ui/2.webp",
-        "assets/images/projects/cm-ui/3.webp",
-        "assets/images/projects/cm-ui/4.webp",
-        "assets/images/projects/cm-ui/5.webp"
-      ],
+      "Title": "Client Administrator Enablement",
+      "Description": "Designed and ran structured training using a Crawl–Walk–Run approach, so six client administrators could handle configuration-related tickets independently. I backed it with 10+ knowledge base articles and knowledge-sharing sessions.",
       "Technologies": [
-        "Angular",
-        "PrimeNg",
-        "Syncfusion",
-        "RxJS",
-        "Node.js",
-        "AWS",
-        "GraphQL"
+        "Training",
+        "Knowledge Base",
+        "Client Success",
+        "Icertis CLM"
       ]
     },
     {
-      "Title": "CM-Careplan",
-      "Description": "Developed a scalable and modular web application within an NX monorepo architecture for managing patient care plans. The application leverages <span class='underline'>Angular</span> for the frontend and <span class='underline'>Node.js</span> for the backend, featuring real-time updates via <span class='underline'>WebSockets</span>, seamless integration with multiple third-party services, and a robust infrastructure hosted on <span class='underline'>AWS</span>. Designed to streamline care plan creation, tracking, and collaboration among healthcare providers.",
-      "imgs": [
-        "assets/images/projects/cm-careplan/1.webp",
-        "assets/images/projects/cm-careplan/2.webp"
-      ],
+      "Title": "Legacy Contract Data Migration",
+      "Description": "Worked on moving legacy contracts into Icertis: mapping source data, validating the migration, verifying metadata and checking documents so the repository stayed accurate and consistent after cutover.",
       "Technologies": [
-        "Angular",
-        "PrimeNg",
-        "RxJS",
-        "Node.js",
-        "AWS",
-        "GraphQL"
+        "Data Mapping",
+        "Validation",
+        "Archiving",
+        "Azure Blob Storage"
+      ]
+    },
+    {
+      "Title": "AI/ML for Contract Management",
+      "Description": "Used Icertis AI/ML capabilities to support intelligent contract management, contract analysis and the automation of contract lifecycle processes for client programs.",
+      "Technologies": [
+        "Icertis AI/ML",
+        "Contract Analysis",
+        "Automation"
       ]
     }
   ],
-  "OtherProjects.Title": "Other Noteworthy Projects",
+  "OtherProjects.Title": "Other Noteworthy Work",
+  "OtherProjects.Subtitle": "Configuration, support and data quality",
   "OtherProjects.Projects": [
     {
-      "Title": "Divyam Shree",
-      "Description": "A conversion-focused brand storefront for a heritage Indian tea & spice company, featuring a 62-frame scroll-driven hero, lazy-loaded sections, rich SEO metadata and live Amazon pricing, fully tested and deployed on AWS.",
-      "ghLink": "https://github.com/chirag8966/divyamshree-ui",
-      "demoLink": "https://divyamshree.com/",
+      "Title": "Contract Configuration",
+      "Description": "Templates, clause libraries, workflows, business rules, metadata and approval processes shaped to each client's requirements, with role-based access through Role Action Mapping.",
       "Technologies": [
-        "React 19",
-        "Vite",
-        "Vitest",
-        "SEO",
-        "AWS S3 + CloudFront"
+        "Templates",
+        "Clauses",
+        "Workflows"
       ]
     },
     {
-      "Title": "FlytBase Drone Platform",
-      "Description": "An end-to-end drone fleet management platform covering mission planning with geospatial visualisation, scheduling, real-time monitoring and an analytics dashboard.",
-      "ghLink": "https://github.com/chirag8966/drone-management-task",
-      "demoLink": "https://flytbase.chiragjain.pro",
+      "Title": "Production Support & SLAs",
+      "Description": "L2/L3 support across multiple client accounts: incident and problem management, root-cause analysis, escalations and steady communication with stakeholders.",
       "Technologies": [
-        "Angular 19",
-        "NgRx",
-        "PrimeNG",
-        "Google Maps",
-        "NestJS",
-        "PostgreSQL"
+        "RCA",
+        "Jira",
+        "ServiceNow"
       ]
     },
     {
-      "Title": "ShopByChirag",
-      "Description": "A modern full-stack e-commerce experience with an interactive cart, special offers and multiple themes, backed by a typed REST API.",
-      "ghLink": "https://github.com/chirag8966/shopping-app",
-      "demoLink": "https://shopbychirag.netlify.app/#/",
+      "Title": "Release & Upgrade Testing",
+      "Description": "UAT, regression testing, release validation and platform upgrade testing to confirm enhancements worked and the application stayed stable.",
       "Technologies": [
-        "Angular 19",
-        "PrimeNG",
-        "Tailwind CSS",
-        "NestJS",
-        "PostgreSQL"
+        "UAT",
+        "Regression",
+        "Releases"
       ]
     },
     {
-      "Title": "Trip Route Visualiser",
-      "Description": "An elegant visualiser that renders multi-leg journeys as a connected timeline, detecting continued trips, repeated legs and level changes in real time.",
-      "ghLink": "https://github.com/chirag8966/transportSimple-assignment",
-      "demoLink": "https://cjtransportsimple.netlify.app",
+      "Title": "Part Number Data Quality",
+      "Description": "At Assent, analyzed SPNs and Part Numbers to find duplicates and mapping issues, and worked with Product, Engineering and Support to resolve discrepancies.",
       "Technologies": [
-        "Angular 18",
-        "Tailwind CSS",
-        "Standalone Components"
+        "Data Validation",
+        "Jira",
+        "Integrations"
       ]
     },
     {
-      "Title": "Jain Tour & Travels",
-      "Description": "A responsive marketing website for a regional travel operator showcasing its fleet, services and pricing.",
-      "ghLink": "https://github.com/chirag8966/Jain-Tours-And-Travels",
-      "demoLink": "https://www.jaintourandtravels.com/",
+      "Title": "Integrations",
+      "Description": "Certified in ICI integrations with SAP Ariba, DocuSign and Adobe Sign, and familiar with ICI architecture for connecting CLM to surrounding systems.",
       "Technologies": [
-        "HTML5",
-        "SCSS",
-        "Bootstrap",
-        "GitHub Actions"
+        "SAP Ariba",
+        "DocuSign",
+        "Adobe Sign"
       ]
     },
     {
-      "Title": "This Portfolio",
-      "Description": "The site you're on: a multilingual Angular portfolio tuned for performance, accessibility and SEO, with lazy-loaded assets and a CI-driven AWS deployment.",
-      "ghLink": "https://github.com/chirag8966/angular-portfolio",
-      "demoLink": "https://chiragj.pro/",
+      "Title": "Salesforce Revenue Cloud",
+      "Description": "Hands-on exposure to Salesforce CRM configuration and Revenue Cloud Advanced concepts: product configuration, pricing and quote management.",
       "Technologies": [
-        "Angular 18",
-        "ngx-translate",
-        "SCSS",
-        "AWS CloudFront"
+        "Salesforce",
+        "Pricing",
+        "Quotes"
       ]
     }
+  ],
+  "Credentials.Title": "Education & Credentials",
+  "Credentials.EducationLabel": "Education",
+  "Credentials.Education": [
+    {
+      "Title": "Master of Computer Applications",
+      "Subtitle": "MIT School of Management, Pune",
+      "Date": "Jun 2017 – Apr 2020"
+    },
+    {
+      "Title": "Bachelor of Computer Science",
+      "Subtitle": "Shivaji University, Kolhapur",
+      "Date": "Jun 2014 – Apr 2017"
+    }
+  ],
+  "Credentials.CertificationsLabel": "Certifications",
+  "Credentials.Certifications": [
+    "ICI AIML Practitioner and Functional Professional",
+    "ICI Practitioner and Administrator",
+    "ICI Functional Architect and Functional Professional",
+    "ICI Obligation Management and Sourcing Consultant",
+    "ICI Risk Management Consultant",
+    "ICI Proposal Management Consultant",
+    "Legacy Migration using Azure Blob Storage",
+    "SAP Ariba – ICI Integration",
+    "DocuSign and Adobe Sign Integration",
+    "Revenue Cloud Consultant Certification",
+    "AIML Foundation",
+    "An Introduction to Interactive Programming in Python",
+    "C and CPP Training"
+  ],
+  "Credentials.LanguagesLabel": "Languages",
+  "Credentials.Languages": [
+    "English",
+    "Hindi",
+    "Sindhi",
+    "Marathi",
+    "Gujarati"
   ],
   "Contact.Pretitle": "What's next?",
   "Contact.Title": "Let's Work Together",
-  "Contact.Content": "Whether you have a role in mind, a product to build or simply want to talk engineering, my inbox is always open. I'll get back to you as soon as I can.",
+  "Contact.Content": "If you have a CLM implementation, a migration or a support engagement in mind, or you just want to talk contracts, my inbox is open. I'll reply as soon as I can.",
   "Contact.Btn": "Say Hello",
+  "Contact.EmailLabel": "Email",
+  "Contact.PhoneLabel": "Phone",
+  "Contact.LinkedInLabel": "LinkedIn",
   "dxBall": {
     "title": "DX Ball",
     "startMessage": "Click to begin",
@@ -235,9 +236,5 @@
     "heading": "Take a Quick Break",
     "description": "A tiny tribute to the classic DX-Ball, rendered on HTML canvas. Move your mouse (or touch and drag) to steer the paddle and clear the wall.",
     "restartButton": "Restart"
-  },
-  "Walkthroughs.Title": "Project Walkthroughs",
-  "OtherProjects.Subtitle": "Client work, product builds and engineering challenges",
-  "OtherProjects.ViewArchive": "View all on GitHub",
-  "Header.ThemeToggle": "Dark theme"
+  }
 }

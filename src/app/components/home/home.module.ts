@@ -8,6 +8,7 @@ import { YearsPipe } from '../../shared/experience';
 import { AboutComponent } from './about/about.component';
 import { BannerComponent } from './banner/banner.component';
 import { ContactComponent } from './contact/contact.component';
+import { CredentialsComponent } from './credentials/credentials.component';
 import { HomeComponent } from './home.component';
 import { JobsComponent } from './jobs/jobs.component';
 import { ProjectsComponent } from './projects/projects.component';
@@ -20,6 +21,7 @@ import { ProjectsComponent } from './projects/projects.component';
     AboutComponent,
     JobsComponent,
     ProjectsComponent,
+    CredentialsComponent,
     ContactComponent
   ],
   imports: [

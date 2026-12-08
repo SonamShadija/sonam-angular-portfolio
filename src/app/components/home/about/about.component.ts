@@ -7,9 +7,5 @@ import { ChangeDetectionStrategy, Component } from '@angular/core';
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class AboutComponent {
-  ownImages = [
-    'assets/images/me.webp',
-    'assets/images/setup.webp',
-    'assets/images/me2.webp',
-  ];
+  ownImages = ['assets/images/me.webp'];
 }

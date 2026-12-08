@@ -1,7 +1,7 @@
 import { Pipe, PipeTransform } from '@angular/core';
 
-/** First day of full-time professional work (SalesTrendz, March 2019). */
-export const CAREER_START = new Date(2019, 2, 1);
+/** First day of full-time professional work (Icertis, June 2020). */
+export const CAREER_START = new Date(2020, 5, 1);
 
 /** Whole years of professional experience as of `today`; updates itself every year. */
 export function yearsOfExperience(today: Date = new Date()): number {

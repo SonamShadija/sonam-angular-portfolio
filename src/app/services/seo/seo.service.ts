@@ -4,16 +4,14 @@ import { Meta, Title } from '@angular/platform-browser';
 import { CAREER_START, yearsOfExperience } from 'src/app/shared/experience';
 
 export const SITE = {
-  url: 'https://chiragj.pro/',
-  name: 'Chirag Jain',
-  jobTitle: 'Assistant Vice President',
-  employer: 'Delta Capita',
-  employerUrl: 'https://www.deltacapita.com/',
-  image: 'https://chiragj.pro/assets/images/og-image.jpg',
-  photo: 'https://chiragj.pro/assets/images/me.webp',
-  email: 'chirag8966@gmail.com',
-  github: 'https://github.com/chirag8966',
-  linkedin: 'https://www.linkedin.com/in/chirag8966/',
+  url: 'https://example.com/',
+  name: 'Sonam Shadija',
+  jobTitle: 'Senior CLM Functional Consultant',
+  location: 'Pune, India',
+  image: 'https://example.com/assets/images/og-image.jpg',
+  photo: 'https://example.com/assets/images/me.webp',
+  email: 'sonamshadija1@gmail.com',
+  linkedin: 'https://www.linkedin.com/in/sonamshadija01',
 };
 
 /**
@@ -32,20 +30,20 @@ export class SeoService {
   init(): void {
     const years = yearsOfExperience();
     // SERP-friendly lengths: title ~55 chars (<= 60), description ~140 chars (<= 160).
-    const title = `${SITE.name} | ${SITE.jobTitle} at ${SITE.employer}`;
+    const title = `${SITE.name} | ${SITE.jobTitle}`;
     const description =
-      `${SITE.name}, ${SITE.jobTitle} at ${SITE.employer}: ${years}+ years building fast, accessible ` +
-      `web platforms with Angular and TypeScript.`;
+      `${SITE.name}, ${SITE.jobTitle}. ${years}+ years in Contract Lifecycle Management and Icertis implementation.`;
     const shareDescription =
-      `${SITE.jobTitle} at ${SITE.employer}. ${years}+ years building high-performance web platforms with Angular & TypeScript. ` +
-      `See my experience, projects and get in touch.`;
+      `${SITE.jobTitle} with ${years}+ years in Contract Lifecycle Management and Icertis implementation. ` +
+      `See my experience, work and credentials, and get in touch.`;
 
     this.title.setTitle(title);
     this.setName('description', description);
     this.setName('author', SITE.name);
     this.setName('keywords', [
-      'Chirag Jain', 'Assistant Vice President', 'Delta Capita', 'Angular developer', 'Frontend engineer',
-      'Software engineer', 'TypeScript', 'RxJS', 'NgRx', 'Node.js', 'Full-stack developer', 'Web applications', 'Portfolio',
+      'Sonam Shadija', 'Senior CLM Functional Consultant', 'Contract Lifecycle Management', 'CLM', 'Icertis',
+      'Icertis CLM', 'Contract configuration', 'Legacy data migration', 'Workflow configuration', 'Business rules',
+      'SAP Ariba', 'DocuSign', 'Adobe Sign', 'Salesforce Revenue Cloud', 'Portfolio',
     ].join(', '));
     this.setName('robots', 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1');
 
@@ -53,24 +51,24 @@ export class SeoService {
     this.setProperty('og:type', 'profile');
     this.setProperty('og:site_name', SITE.name);
     this.setProperty('og:url', SITE.url);
-    this.setProperty('og:title', `${SITE.name} | ${SITE.jobTitle} at ${SITE.employer}`);
+    this.setProperty('og:title', title);
     this.setProperty('og:description', shareDescription);
     this.setProperty('og:image', SITE.image);
     this.setProperty('og:image:secure_url', SITE.image);
     this.setProperty('og:image:type', 'image/jpeg');
     this.setProperty('og:image:width', '1200');
     this.setProperty('og:image:height', '630');
-    this.setProperty('og:image:alt', `${SITE.name} | ${SITE.jobTitle} at ${SITE.employer}`);
+    this.setProperty('og:image:alt', title);
     this.setProperty('og:locale', 'en_US');
-    this.setProperty('profile:first_name', 'Chirag');
-    this.setProperty('profile:last_name', 'Jain');
+    this.setProperty('profile:first_name', 'Sonam');
+    this.setProperty('profile:last_name', 'Shadija');
 
     // X / Twitter
     this.setName('twitter:card', 'summary_large_image');
-    this.setName('twitter:title', `${SITE.name} | ${SITE.jobTitle} at ${SITE.employer}`);
+    this.setName('twitter:title', title);
     this.setName('twitter:description', shareDescription);
     this.setName('twitter:image', SITE.image);
-    this.setName('twitter:image:alt', `${SITE.name} | ${SITE.jobTitle} at ${SITE.employer}`);
+    this.setName('twitter:image:alt', title);
 
     this.setCanonical(SITE.url);
     this.setJsonLd(years);
@@ -104,17 +102,19 @@ export class SeoService {
           '@type': 'Person',
           '@id': `${SITE.url}#person`,
           name: SITE.name,
-          givenName: 'Chirag',
-          familyName: 'Jain',
+          givenName: 'Sonam',
+          familyName: 'Shadija',
           url: SITE.url,
           image: SITE.photo,
           email: SITE.email,
           jobTitle: SITE.jobTitle,
-          description: `Software engineer with ${years}+ years of experience (since ${CAREER_START.getFullYear()}) who specializes in building web applications end to end with Angular, Node.js and databases.`,
-          worksFor: { '@type': 'Organization', name: SITE.employer, url: SITE.employerUrl },
-          knowsAbout: ['Angular', 'TypeScript', 'JavaScript', 'RxJS', 'NgRx', 'Node.js', 'NestJS', 'React',
-            'Frontend Architecture', 'Web Performance', 'Web Accessibility', 'AWS', 'Solution Design'],
-          sameAs: [SITE.github, SITE.linkedin],
+          description: `${SITE.jobTitle} with ${years}+ years of experience (since ${CAREER_START.getFullYear()}) in Contract Lifecycle Management and Icertis implementation.`,
+          address: { '@type': 'PostalAddress', addressLocality: 'Pune', addressCountry: 'IN' },
+          knowsAbout: ['Contract Lifecycle Management', 'Icertis CLM', 'Icertis AI/ML', 'Contract configuration',
+            'Legacy contract data migration', 'Workflow configuration', 'Business rules', 'Clause management',
+            'SAP Ariba integration', 'DocuSign integration', 'Adobe Sign integration', 'Salesforce Revenue Cloud',
+            'Production support', 'UAT and regression testing'],
+          sameAs: [SITE.linkedin],
         },
         {
           '@type': 'WebSite',
@@ -128,7 +128,7 @@ export class SeoService {
           '@type': 'ProfilePage',
           '@id': `${SITE.url}#profilepage`,
           url: SITE.url,
-          name: `${SITE.name} | ${SITE.jobTitle} at ${SITE.employer}`,
+          name: `${SITE.name} | ${SITE.jobTitle}`,
           isPartOf: { '@id': `${SITE.url}#website` },
           mainEntity: { '@id': `${SITE.url}#person` },
           dateModified: new Date().toISOString().split('T')[0],

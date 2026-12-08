@@ -35,7 +35,7 @@ const GAME_COLORS = {
 const GAME_TEXT = {
   TITLE: 'DX Ball',
   START_MESSAGE: 'Click to begin',
-  GAME_OVER: 'It was cool while it lasted! lets hire Chirag now.',
+  GAME_OVER: 'It was cool while it lasted! lets hire Sonam now.',
   RESTART_MESSAGE: 'Click to restart',
   CONTINUE_MESSAGE: 'Click to continue',
   SCORE_PREFIX: 'Score: ',

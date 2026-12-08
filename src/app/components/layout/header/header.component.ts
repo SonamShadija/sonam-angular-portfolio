@@ -16,7 +16,6 @@ interface MenuItem {
   translationKey: string;
   scrollTarget: string;
   analyticsEvent: string;
-  isCV?: boolean;
 }
 
 @Component({
@@ -32,7 +31,6 @@ export class HeaderComponent implements OnInit {
   selectedLang: LanguageCode = 'en';
   langMenuOpen = false;
   @ViewChild('langDropdown') langDropdown?: ElementRef<HTMLElement>;
-  cvName: string = "";
 
   menuItems: MenuItem[] = [
     {
@@ -56,14 +54,14 @@ export class HeaderComponent implements OnInit {
     {
       number: '04.',
       translationKey: 'Header.Item4',
-      scrollTarget: 'contact',
-      analyticsEvent: 'click_contact'
+      scrollTarget: 'credentials',
+      analyticsEvent: 'click_credentials'
     },
     {
-      translationKey: 'Header.cvBtn',
-      scrollTarget: '',
-      analyticsEvent: '',
-      isCV: true
+      number: '05.',
+      translationKey: 'Header.Item5',
+      scrollTarget: 'contact',
+      analyticsEvent: 'click_contact'
     }
   ];
 
@@ -130,30 +128,8 @@ export class HeaderComponent implements OnInit {
     if (item.analyticsEvent) {
       this.analyticsService.sendAnalyticEvent(item.analyticsEvent, "menu", "click");
     }
-    if (item.isCV) {
-      this.analyticsService.sendAnalyticEvent("click_Download_Resume", "menu", "download");
-      this.responsiveMenuVisible = false;
-      return; // let the browser open the PDF
-    }
     event.preventDefault();
     this.scroll(item.scrollTarget);
-  }
-
-  handleMenuItemClick(item: MenuItem) {
-    if (item.analyticsEvent) {
-      this.analyticsService.sendAnalyticEvent(item.analyticsEvent, "menu", "click");
-    }
-    if (item.isCV) {
-      this.downloadCV();
-    } else {
-      this.scroll(item.scrollTarget);
-    }
-  }
-
-  downloadCV() {
-    // base href is "/", so this resolves correctly whatever the current (language) URL is
-    window.open("assets/cv/resume.pdf", "_blank", "noopener");
-
   }
 
   /** Passive scroll listener outside Angular; change detection runs only when the shadow state flips. */

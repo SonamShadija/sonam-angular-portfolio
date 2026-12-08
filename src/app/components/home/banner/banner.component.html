@@ -5,8 +5,8 @@
             <div class="content">
                 <p class="banner-pretitle">{{"Banner.Pretitle" | translate}}</p>
                 <div class='banner-title'>
-                    <h1>Chirag <span class="colorGreen">J</span>ain.</h1>
-                    <p class="banner-role">Software Engineer</p>
+                    <h1>Sonam <span class="colorGreen">S</span>hadija.</h1>
+                    <p class="banner-role">{{"Banner.Tagline" | translate}}</p>
                     <span class="banner-accent" aria-hidden="true"></span>
                 </div>
                 <div class='banner-description'>
@@ -14,10 +14,7 @@
                 </div>
             </div>
             <div class="div-btn-banner">
-                <a href="assets/cv/resume.pdf" target="_blank" rel="noopener" (click)='analyticsService.sendAnalyticEvent("click_Download_Resume", "banner", "download")' class="main-btn">
-                    Resume
-                </a>
-                <a (click)='analyticsService.sendAnalyticEvent("click_send_mail", "banner", "email")' href="mailto:chirag8966@gmail.com" class="main-btn">
+                <a (click)='analyticsService.sendAnalyticEvent("click_send_mail", "banner", "email")' href="mailto:sonamshadija1@gmail.com" class="main-btn">
                     {{"Banner.ActionBtn" | translate}}
                 </a>
             </div>

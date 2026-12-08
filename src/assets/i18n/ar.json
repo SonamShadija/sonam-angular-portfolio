@@ -1,243 +1,240 @@
 {
-  "Header.Item1": "عني",
-  "Header.Item2": "الخبرة",
-  "Header.Item3": "الأعمال",
-  "Header.Item4": "اتصل بي",
-  "Header.cvBtn": "السيرة الذاتية",
-  "Header.cvName": "resume.pdf",
-  "Banner.Pretitle": "مرحباً، اسمي",
-  "Banner.Description": "أتخصص في بناء تطبيقات الويب من الواجهة إلى قاعدة البيانات: <span class='underline'>Angular</span> للواجهة الأمامية و<span class='underline'>Node.js</span> للخادم وقاعدة البيانات خلفهما. على مدى <span class='underline'>أكثر من %YEARS% سنوات</span> بنيت منصات تعتمد عليها فرق التقنية المالية والتقنية الصحية كل يوم.",
-  "Banner.ActionBtn": "تواصل معي",
-  "AboutMe.Title": "عني",
+  "Header.Item1": "About Me",
+  "Header.Item2": "Experience",
+  "Header.Item3": "Work",
+  "Header.Item4": "Credentials",
+  "Header.Item5": "Contact",
+  "Header.ThemeToggle": "Dark theme",
+  "Banner.Pretitle": "Hi, my name is",
+  "Banner.Tagline": "I configure contract systems that teams actually use.",
+  "Banner.Description": "I'm a Senior CLM Functional Consultant with <span class='underline'>%YEARS%+ years</span> in Contract Lifecycle Management. I've spent most of that time on <span class='underline'>Icertis</span>: gathering requirements, configuring workflows and templates, migrating legacy contracts, and keeping production running for clients.",
+  "Banner.ActionBtn": "Get In Touch",
+  "AboutMe.Title": "About Me",
   "AboutMe.Paragraphs": [
-    "أنا مهندس برمجيات full-stack، وبعد <span class='underline'>أكثر من %YEARS% سنوات</span> ما زلت أستمتع بأخذ مشكلة عمل معقدة وجعلها تبدو بسيطة على الشاشة. أعمل حالياً <span class='underline'>نائباً للرئيس المساعد في Delta Capita</span> على برمجيات لقطاع الخدمات المالية.",
-    "قبل ذلك قضيت قرابة خمس سنوات في CareMonitor مسؤولاً عن هندسة الواجهات الأمامية لمنصات رعاية صحية يعتمد عليها المرضى والأطباء. نما فريق الواجهات من 3 إلى 8 مهندسين، وأطلقنا معاً منتجات <span class='underline'>الرعاية الصحية عن بُعد</span> و<span class='underline'>الوصفات الإلكترونية</span> و<span class='underline'>الجدولة</span> التي يستخدمها أكثر من 15 ألف شخص.",
-    "أكثر ما يهمني هو أجزاء البرمجيات التي لا يلاحظها أحد إلا عندما تتعطل، مثل صفحة بطيئة أو نموذج لا يستطيع قارئ الشاشة إكماله. أحب أيضاً الإرشاد ومراجعات الكود التي يتعلم منها الطرفان. خارج العمل أبني مواقع للشركات الصغيرة وأعمل على بعض المشاريع الجانبية.",
-    "التقنيات التي أعمل بها بانتظام:"
+    "Contracts are where a business promises things to other people, and I like making that process easier to run. I deliver CLM implementations end to end: <span class='underline'>requirements gathering, solution design, configuration, testing, deployment support and post-go-live assistance</span>.",
+    "On the configuration side I work with contract templates, clause management, workflows, business rules, metadata, approval processes and role-based access. I've also worked with Icertis AI/ML capabilities, legacy contract data migration and contract archiving.",
+    "Clients rely on me for production support too. I handle incidents, root-cause analysis and SLA adherence, and I coordinate across teams to get issues closed. I also train people: I taught <span class='underline'>six client administrators</span> to resolve configuration tickets on their own and wrote <span class='underline'>10+ knowledge base articles</span> along the way.",
+    "Technologies and areas I work with:"
   ],
   "AboutMe.technologies": [
-    "Angular",
-    "TypeScript",
-    "RxJS / NgRx",
-    "JavaScript",
-    "Node.js / NestJS",
-    "React",
-    "HTML & SCSS",
-    "Tailwind CSS",
-    "GraphQL",
-    "AWS",
-    "Nx Monorepos",
-    "CI / CD"
+    "Icertis CLM",
+    "Workflow Configuration",
+    "Clause Management",
+    "Business Rules",
+    "Metadata & Templates",
+    "Role Action Mapping",
+    "Legacy Data Migration",
+    "Azure Blob Storage",
+    "ICI Architecture",
+    "Jira & ServiceNow",
+    "SQL & MySQL",
+    "UAT & Regression Testing"
   ],
-  "Experience.Title": "الخبرة",
+  "Experience.Title": "Where I've Worked",
   "Experience.Jobs": [
     {
-      "Tab": "Delta Capita",
-      "Title": "نائب رئيس مساعد",
-      "Date": "2025 - الحاضر",
+      "Tab": "Assent",
+      "Title": "Consultant, Data & Integrations",
+      "Date": "Aug 2026 – Oct 2026 · Pune, India",
       "Description": [
-        "🏦 مسؤول عن تسليم الواجهات الأمامية لمنصات أسواق رأس المال والتقنية التنظيمية التي تستخدمها مؤسسات مالية عالمية.",
-        "🧭 أحدد بنية تطبيقات Angular للمؤسسات: مكتبات مكونات مشتركة وإدارة الحالة وميزانيات الأداء.",
-        "🤝 أعمل مع مالكي المنتجات ومحللي الأعمال لتحويل المسارات المالية إلى شاشات يمكن استخدامها دون تدريب.",
-        "👥 أرشد المهندسين وأحافظ على الجودة عبر معايير مراجعة الكود والاختبارات الآلية وCI/CD.",
-        "🤖 أعتمد التطوير بمساعدة الذكاء الاصطناعي حيث يسرّع التسليم دون المساس بالجودة أو الأمان."
+        "Supported implementation and data-integration work: requirements gathering, data validation, integration coordination and contract data management.",
+        "Analyzed SPNs and Part Numbers to find duplicate records, data inconsistencies and mapping issues, keeping metadata accurate and reporting consistent.",
+        "Worked with clients and the Product, Engineering and Support teams to investigate data discrepancies, clarify business rules and track resolution in Jira.",
+        "Sent client updates, monitored SLA adherence, followed up on remediation and supported post-implementation handovers."
       ]
     },
     {
-      "Tab": "CareMonitor",
-      "Title": "عضو في الهيئة الفنية",
-      "Date": "مايو 2020 - مارس 2025",
+      "Tab": "LTIMindtree",
+      "Title": "Software Engineer Specialist",
+      "Date": "Dec 2025 – Jul 2026 · Pune, India",
       "Description": [
-        "👨‍🏫 قمت بقيادة قسم الواجهة الأمامية كمسؤول عن الفريق، حيث قمت بتوسيع فريق هندسة واجهة المستخدم من 3 إلى 8 أعضاء من خلال التوظيف الاستراتيجي والإرشاد والتوجيه الفني المباشر.",
-        "🧑‍💼 ساهمت في توظيف المهندسين الذين نمت بهم الشركة من 5 إلى أكثر من 40 شخصاً.",
-        "🏥 بنيت تطبيقات رعاية صحية منها الرعاية الصحية عن بُعد والوصفات الإلكترونية والجدولة بالشراكة مع حكومة NSW، حتى تجاوزت 15 ألف مستخدم.",
-        "⚙️ عملت بـ Angular وRxJS وGraphQL وREST، مع CI/CD للحفاظ على استقرار الإصدارات.",
-        "♿ بدأت العمل على إمكانية الوصول وتجربة المستخدم: وثائق مشتركة وقوائم تحقق للمطورين وقواعد للـ PR والإصدارات دعمت الامتثال لمعيار ISO.",
-        "🧠 حسّنت أسلوب عمل الفريق عن بُعد: تتبع منظم للمهام وملاحظات إصدار واضحة."
+        "Built working knowledge of CLM processes, including contract workflows, business requirements and application functionality.",
+        "Supported application testing, debugging, issue analysis and implementation activities, focusing on functional validation and solution quality.",
+        "Gained hands-on exposure to Salesforce CRM configuration and customization, and to Revenue Cloud Advanced concepts such as product configuration, pricing and quote management."
       ]
     },
     {
-      "Tab": "Freelance",
-      "Title": "مطور متكامل",
-      "Date": "يناير 2023 - فبراير 2023",
+      "Tab": "Icertis",
+      "Title": "Senior Functional Consultant",
+      "Date": "Jun 2020 – Dec 2025 · Pune, India",
       "Description": [
-        "🌐 بنيت موقع PHP متجاوباً لشركة Jain Tour & Travels (jaintourandtravels.com) مع خرائط Google وتحميل أقل من ثانية باستخدام صور عبر CDN.",
-        "📨 قمت بدمج خدمات API الرسائل النصية للاتصال في الوقت الفعلي وتأكيدات الحجوزات.",
-        "🧩 صممت نماذج استفسار وحجز بسيطة تعمل على أي جهاز.",
-        "🚀 توليت الاستضافة والإعدادات وضبط الأداء للموقع المنشور."
+        "Delivered functional implementation work across business requirements analysis, process design, Icertis CLM configuration, testing and deployment support.",
+        "Configured and supported contract templates, clause management, workflows, business rules, metadata and approval processes for client-specific needs.",
+        "Worked on Icertis AI/ML capabilities for intelligent contract management, contract analysis and automation of lifecycle processes.",
+        "Took part in legacy contract data migration: data mapping, migration validation, metadata verification and document checks.",
+        "Managed production support, enhancements and high-priority issues, with troubleshooting and root-cause analysis to meet SLAs.",
+        "Tracked incidents, tickets, defects and change requests in Jira and ServiceNow, and coordinated resolution with the relevant teams.",
+        "Supported UAT, regression testing, release validation and platform upgrade testing.",
+        "Trained six client administrators using a Crawl–Walk–Run approach and wrote 10+ knowledge base articles."
       ]
     },
     {
-      "Tab": "SalesTrendz",
-      "Title": "مطور واجهة المستخدم",
-      "Date": "مارس 2019 - يناير 2020",
+      "Tab": "Censitive Creations",
+      "Title": "Web Developer",
+      "Date": "Dec 2019 – May 2020 · Pune, India",
       "Description": [
-        "🚀 بنيت تطبيقات Angular قابلة للصيانة بمكونات وخدمات وبنية MVC نظيفة.",
-        "⚡ خفضت أوقات التحميل بنسبة 30% عبر تحسينات أداء مركزة للواجهة.",
-        "🤝 شاركت في نقاشات بين الفرق وأعددت مسارات Git تشمل إدارة الـ PR ومراجعات الكود.",
-        "🧠 تأقلمت بسرعة في شركة ناشئة وتعرضت لمشكلات منتج حقيقية وتسليم رشيق.",
-        "🛠️ قمت بدمج واجهات برمجة التطبيقات وأدوات الطرف الثالث مثل خرائط Google وSentry لتحسين وظائف التطبيق ومراقبة موثوقية المنتج في الإنتاج.",
-        "🧩 عملت مع المصممين والـ backend وQA لتسليم واجهات سهلة وسريعة ومصقولة."
+        "Contributed to website development, maintenance and functional enhancements based on business requirements.",
+        "Implemented website updates and supported troubleshooting with relevant web technologies."
       ]
     },
     {
-      "Tab": "MIT Pune",
-      "Title": "مطور واجهة المستخدم",
-      "Date": "أكتوبر 2019 - ديسمبر 2019",
+      "Tab": "BR Web Solutions",
+      "Title": "Web Developer",
+      "Date": "May 2019 – Jun 2019 · Pune, India",
       "Description": [
-        "🧑‍💻 طورت Technocon Lakshya، منصة التسجيل للحدث الرئيسي في MIT Pune.",
-        "🔗 دمجت Townscript لإدارة التذاكر والمشاركين.",
-        "🌐 نشرت الموقع على خادم الكلية فأصبح التسجيل رقمياً بالكامل."
-      ]
-    },
-    {
-      "Tab": "Jabong.com",
-      "Title": "مدير خدمة العملاء",
-      "Date": "مايو 2016 - أغسطس 2016",
-      "Description": [
-        "🤝 ساعدت العملاء بسرعة وحافظت على تواصل واضح.",
-        "🎓 شرحت للعملاء طريقة عمل المنتج ليستفيدوا منه أكثر.",
-        "🛠️ حللت الشكاوى بهدوء وحولت المواقف المزعجة إلى نتائج جيدة."
+        "Supported website design, development and maintenance using HTML, CSS and JavaScript.",
+        "Worked with teammates to improve site functionality, fix technical issues and improve the user experience.",
+        "Helped with frontend and backend troubleshooting and site updates."
       ]
     }
   ],
-  "FeatureProjects.Title": "أعمال مميزة",
-  "FeatureProjects.Label": "مشروع مميز",
+  "FeatureProjects.Title": "Things I've Built & Delivered",
+  "FeatureProjects.Label": "Featured Delivery",
   "FeatureProjects.Projects": [
     {
-      "Title": "CM-UI",
-      "Description": "قمت بتطوير تطبيق ويب شامل في CareMonitor لإدارة المرضى والمراقبة عن بعد والرعاية الافتراضية. تم بناؤه باستخدام <span class='underline'>Angular</span> و<span class='underline'>Node.js</span>، مع دعم <span class='underline'>WebSockets</span> و<span class='underline'>تكاملات متعددة مع جهات خارجية</span>، والبنية التحتية مُدارة بالكامل على <span class='underline'>AWS</span>.",
-      "imgs": [
-        "assets/images/projects/cm-ui/1.webp",
-        "assets/images/projects/cm-ui/2.webp",
-        "assets/images/projects/cm-ui/3.webp",
-        "assets/images/projects/cm-ui/4.webp",
-        "assets/images/projects/cm-ui/5.webp"
-      ],
+      "Title": "Client Administrator Enablement",
+      "Description": "Designed and ran structured training using a Crawl–Walk–Run approach, so six client administrators could handle configuration-related tickets independently. I backed it with 10+ knowledge base articles and knowledge-sharing sessions.",
       "Technologies": [
-        "Angular",
-        "PrimeNg",
-        "Syncfusion",
-        "RxJS",
-        "Node.js",
-        "AWS",
-        "GraphQL"
+        "Training",
+        "Knowledge Base",
+        "Client Success",
+        "Icertis CLM"
       ]
     },
     {
-      "Title": "CM-Careplan",
-      "Description": "قمت بتطوير تطبيق ويب قابل للتطوير ومعياري ضمن بنية NX monorepo لإدارة خطط رعاية المرضى. يستخدم التطبيق <span class='underline'>Angular</span> لواجهة المستخدم و<span class='underline'>Node.js</span> للخلفية، مع ميزات تحديثات في الوقت الحقيقي عبر <span class='underline'>WebSockets</span>، وتكامل سلس مع خدمات متعددة من جهات خارجية، وبنية تحتية قوية مستضافة على <span class='underline'>AWS</span>. تم تصميمه لتبسيط إنشاء خطط الرعاية وتتبعها والتعاون بين مقدمي الرعاية الصحية.",
-      "imgs": [
-        "assets/images/projects/cm-careplan/1.webp",
-        "assets/images/projects/cm-careplan/2.webp"
-      ],
+      "Title": "Legacy Contract Data Migration",
+      "Description": "Worked on moving legacy contracts into Icertis: mapping source data, validating the migration, verifying metadata and checking documents so the repository stayed accurate and consistent after cutover.",
       "Technologies": [
-        "Angular",
-        "PrimeNg",
-        "RxJS",
-        "Node.js",
-        "AWS",
-        "GraphQL"
+        "Data Mapping",
+        "Validation",
+        "Archiving",
+        "Azure Blob Storage"
+      ]
+    },
+    {
+      "Title": "AI/ML for Contract Management",
+      "Description": "Used Icertis AI/ML capabilities to support intelligent contract management, contract analysis and the automation of contract lifecycle processes for client programs.",
+      "Technologies": [
+        "Icertis AI/ML",
+        "Contract Analysis",
+        "Automation"
       ]
     }
   ],
-  "OtherProjects.Title": "مشاريع أخرى جديرة بالاهتمام",
+  "OtherProjects.Title": "Other Noteworthy Work",
+  "OtherProjects.Subtitle": "Configuration, support and data quality",
   "OtherProjects.Projects": [
     {
-      "Title": "Divyam Shree",
-      "Description": "متجر علامة تجارية يركز على التحويل لشركة هندية عريقة للشاي والتوابل، يتضمن واجهة متحركة من 62 إطاراً مدفوعة بالتمرير، وأقساماً بتحميل مؤجل، وتحسيناً متقدماً لمحركات البحث، وأسعار Amazon مباشرة، مع اختبارات كاملة ونشر على AWS.",
-      "ghLink": "https://github.com/chirag8966/divyamshree-ui",
-      "demoLink": "https://divyamshree.com/",
+      "Title": "Contract Configuration",
+      "Description": "Templates, clause libraries, workflows, business rules, metadata and approval processes shaped to each client's requirements, with role-based access through Role Action Mapping.",
       "Technologies": [
-        "React 19",
-        "Vite",
-        "Vitest",
-        "SEO",
-        "AWS S3 + CloudFront"
+        "Templates",
+        "Clauses",
+        "Workflows"
       ]
     },
     {
-      "Title": "FlytBase Drone Platform",
-      "Description": "منصة متكاملة لإدارة أساطيل الطائرات المسيّرة تشمل تخطيط المهام مع العرض الجغرافي، والجدولة، والمراقبة الفورية، ولوحة تحليلات.",
-      "ghLink": "https://github.com/chirag8966/drone-management-task",
-      "demoLink": "https://flytbase.chiragjain.pro",
+      "Title": "Production Support & SLAs",
+      "Description": "L2/L3 support across multiple client accounts: incident and problem management, root-cause analysis, escalations and steady communication with stakeholders.",
       "Technologies": [
-        "Angular 19",
-        "NgRx",
-        "PrimeNG",
-        "Google Maps",
-        "NestJS",
-        "PostgreSQL"
+        "RCA",
+        "Jira",
+        "ServiceNow"
       ]
     },
     {
-      "Title": "ShopByChirag",
-      "Description": "تجربة تجارة إلكترونية حديثة متكاملة مع سلة تفاعلية وعروض خاصة وسمات متعددة، مدعومة بواجهة REST API محددة الأنواع.",
-      "ghLink": "https://github.com/chirag8966/shopping-app",
-      "demoLink": "https://shopbychirag.netlify.app/#/",
+      "Title": "Release & Upgrade Testing",
+      "Description": "UAT, regression testing, release validation and platform upgrade testing to confirm enhancements worked and the application stayed stable.",
       "Technologies": [
-        "Angular 19",
-        "PrimeNG",
-        "Tailwind CSS",
-        "NestJS",
-        "PostgreSQL"
+        "UAT",
+        "Regression",
+        "Releases"
       ]
     },
     {
-      "Title": "Trip Route Visualiser",
-      "Description": "أداة عرض أنيقة تمثل الرحلات متعددة المراحل كخط زمني متصل، وتكتشف الرحلات المتتابعة والمراحل المتكررة وتغيرات المستوى فورياً.",
-      "ghLink": "https://github.com/chirag8966/transportSimple-assignment",
-      "demoLink": "https://cjtransportsimple.netlify.app",
+      "Title": "Part Number Data Quality",
+      "Description": "At Assent, analyzed SPNs and Part Numbers to find duplicates and mapping issues, and worked with Product, Engineering and Support to resolve discrepancies.",
       "Technologies": [
-        "Angular 18",
-        "Tailwind CSS",
-        "Standalone Components"
+        "Data Validation",
+        "Jira",
+        "Integrations"
       ]
     },
     {
-      "Title": "Jain Tour & Travels",
-      "Description": "موقع تسويقي متجاوب لمشغل رحلات إقليمي يعرض أسطوله وخدماته وأسعاره.",
-      "ghLink": "https://github.com/chirag8966/Jain-Tours-And-Travels",
-      "demoLink": "https://www.jaintourandtravels.com/",
+      "Title": "Integrations",
+      "Description": "Certified in ICI integrations with SAP Ariba, DocuSign and Adobe Sign, and familiar with ICI architecture for connecting CLM to surrounding systems.",
       "Technologies": [
-        "HTML5",
-        "SCSS",
-        "Bootstrap",
-        "GitHub Actions"
+        "SAP Ariba",
+        "DocuSign",
+        "Adobe Sign"
       ]
     },
     {
-      "Title": "This Portfolio",
-      "Description": "الموقع الذي تتصفحه الآن: معرض أعمال Angular متعدد اللغات ومحسّن للأداء وسهولة الوصول ومحركات البحث، مع تحميل مؤجل للموارد ونشر آلي على AWS.",
-      "ghLink": "https://github.com/chirag8966/angular-portfolio",
-      "demoLink": "https://chiragj.pro/",
+      "Title": "Salesforce Revenue Cloud",
+      "Description": "Hands-on exposure to Salesforce CRM configuration and Revenue Cloud Advanced concepts: product configuration, pricing and quote management.",
       "Technologies": [
-        "Angular 18",
-        "ngx-translate",
-        "SCSS",
-        "AWS CloudFront"
+        "Salesforce",
+        "Pricing",
+        "Quotes"
       ]
     }
   ],
-  "Contact.Pretitle": "ما التالي؟",
-  "Contact.Title": "لنعمل معاً",
-  "Contact.Content": "سواء كان لديك دور وظيفي في ذهنك، أو منتج تريد بناءه، أو ترغب فقط في الحديث عن الهندسة، فبريدي مفتوح دائماً. سأرد عليك في أقرب وقت ممكن.",
-  "Contact.Btn": "راسلني",
+  "Credentials.Title": "Education & Credentials",
+  "Credentials.EducationLabel": "Education",
+  "Credentials.Education": [
+    {
+      "Title": "Master of Computer Applications",
+      "Subtitle": "MIT School of Management, Pune",
+      "Date": "Jun 2017 – Apr 2020"
+    },
+    {
+      "Title": "Bachelor of Computer Science",
+      "Subtitle": "Shivaji University, Kolhapur",
+      "Date": "Jun 2014 – Apr 2017"
+    }
+  ],
+  "Credentials.CertificationsLabel": "Certifications",
+  "Credentials.Certifications": [
+    "ICI AIML Practitioner and Functional Professional",
+    "ICI Practitioner and Administrator",
+    "ICI Functional Architect and Functional Professional",
+    "ICI Obligation Management and Sourcing Consultant",
+    "ICI Risk Management Consultant",
+    "ICI Proposal Management Consultant",
+    "Legacy Migration using Azure Blob Storage",
+    "SAP Ariba – ICI Integration",
+    "DocuSign and Adobe Sign Integration",
+    "Revenue Cloud Consultant Certification",
+    "AIML Foundation",
+    "An Introduction to Interactive Programming in Python",
+    "C and CPP Training"
+  ],
+  "Credentials.LanguagesLabel": "Languages",
+  "Credentials.Languages": [
+    "English",
+    "Hindi",
+    "Sindhi",
+    "Marathi",
+    "Gujarati"
+  ],
+  "Contact.Pretitle": "What's next?",
+  "Contact.Title": "Let's Work Together",
+  "Contact.Content": "If you have a CLM implementation, a migration or a support engagement in mind, or you just want to talk contracts, my inbox is open. I'll reply as soon as I can.",
+  "Contact.Btn": "Say Hello",
+  "Contact.EmailLabel": "Email",
+  "Contact.PhoneLabel": "Phone",
+  "Contact.LinkedInLabel": "LinkedIn",
   "dxBall": {
     "title": "DX Ball",
-    "startMessage": "انقر للبدء",
-    "gameOver": "انتهت اللعبة، جولة رائعة!",
-    "restartMessage": "انقر للعب مجدداً",
-    "continueMessage": "انقر للمتابعة",
-    "score": "النتيجة: {{score}}",
-    "lives": "الأرواح: {{lives}}",
-    "pretitle": "جولة إضافية",
-    "heading": "خذ استراحة قصيرة",
-    "description": "تحية صغيرة للعبة DX-Ball الكلاسيكية، مرسومة على HTML canvas. حرّك الفأرة، أو المس واسحب، لتوجيه المضرب وتحطيم الجدار.",
-    "restartButton": "إعادة"
-  },
-  "Walkthroughs.Title": "جولات في المشاريع",
-  "OtherProjects.Subtitle": "أعمال للعملاء ومنتجات وتحديات هندسية",
-  "OtherProjects.ViewArchive": "عرض الكل على GitHub",
-  "Header.ThemeToggle": "السمة الداكنة"
+    "startMessage": "Click to begin",
+    "gameOver": "Game over. Great run!",
+    "restartMessage": "Click to play again",
+    "continueMessage": "Click to continue",
+    "score": "Score: {{score}}",
+    "lives": "Lives: {{lives}}",
+    "pretitle": "Bonus round",
+    "heading": "Take a Quick Break",
+    "description": "A tiny tribute to the classic DX-Ball, rendered on HTML canvas. Move your mouse (or touch and drag) to steer the paddle and clear the wall.",
+    "restartButton": "Restart"
+  }
 }

@@ -3,8 +3,8 @@
 <nav class="navbar main-navbar on-top" [class.nav-shadow]="this.pageYPosition > 0">
     <div class="container">
         <!-- Logo -->
-        <a class="navbar-brand text-light cursor-pointer" href="#" (click)="$event.preventDefault(); logoClickHandler()" aria-label="Chirag Jain, back to top">
-            <img src="assets/images/logo.png" width="25" height="44" alt="" />
+        <a class="navbar-brand text-light cursor-pointer" href="#" (click)="$event.preventDefault(); logoClickHandler()" aria-label="Sonam Shadija, back to top">
+            <span class="logo-mark" aria-hidden="true">SS</span>
         </a>
 
         <!-- Desktop Menu -->
@@ -12,15 +12,13 @@
             <!-- Navigation Items: real hrefs so crawlers and keyboard users can follow them -->
             @for (item of menuItems; track item.translationKey) {
                 <li class="nav-item">
-                    <a class="nav-link" [ngClass]="{'main-btn': item.isCV, 'cv-btn': item.isCV}"
-                       [href]="item.isCV ? 'assets/cv/resume.pdf' : '#' + item.scrollTarget"
-                       [attr.target]="item.isCV ? '_blank' : null"
-                       [attr.rel]="item.isCV ? 'noopener' : null"
+                    <a class="nav-link"
+                       [href]="'#' + item.scrollTarget"
                        (click)="onMenuClick($event, item)">
                         @if (item.number) {
                             <span class="nav-number">{{ item.number }}</span>
                         }
-                        <span class="nav-text" [ngClass]="{'underline': !item.isCV}">
+                        <span class="nav-text underline">
                             {{ item.translationKey | translate }}
                         </span>
                     </a>
@@ -87,10 +85,8 @@
                         <!-- Mobile Navigation Items -->
                         @for (item of menuItems; track item.translationKey) {
                             <li>
-                                <a class="menu-link" [ngClass]="{'main-btn': item.isCV, 'cv-btn': item.isCV}"
-                                   [href]="item.isCV ? 'assets/cv/resume.pdf' : '#' + item.scrollTarget"
-                                   [attr.target]="item.isCV ? '_blank' : null"
-                                   [attr.rel]="item.isCV ? 'noopener' : null"
+                                <a class="menu-link"
+                                   [href]="'#' + item.scrollTarget"
                                    [attr.tabindex]="responsiveMenuVisible ? null : -1"
                                    (click)="onMenuClick($event, item)">
                                     @if (item.number) {

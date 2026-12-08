@@ -2,7 +2,7 @@ import { Component, OnInit, AfterViewInit } from '@angular/core';
 import { AnalyticsService } from 'src/app/services/analytics/analytics.service';
 
 interface SocialLink {
-  icon: 'github' | 'linkedin' | '';
+  icon: 'linkedin' | '';
   label?: string;
   url: string;
   analyticsEvent: string;
@@ -28,17 +28,9 @@ export class FooterComponent {
 
   socialLinks: SocialLink[] = [
     {
-      icon: 'github',
-      label: 'GitHub',
-      url: 'https://github.com/chirag8966',
-      analyticsEvent: 'click_github',
-      analyticsCategory: 'footer',
-      analyticsAction: 'github'
-    },
-    {
       icon: 'linkedin',
       label: 'LinkedIn',
-      url: 'https://www.linkedin.com/in/chirag8966/',
+      url: 'https://www.linkedin.com/in/sonamshadija01',
       analyticsEvent: 'click_linkedin',
       analyticsCategory: 'footer',
       analyticsAction: 'linkedin'
@@ -47,7 +39,7 @@ export class FooterComponent {
 
   emailLink: SocialLink = {
     icon: '',
-    url: 'mailto:chirag8966@gmail.com',
+    url: 'mailto:sonamshadija1@gmail.com',
     analyticsEvent: 'click_send_mail',
     analyticsCategory: 'footer',
     analyticsAction: 'email'
@@ -55,9 +47,9 @@ export class FooterComponent {
 
   credits: Credit[] = [
     {
-      text: 'Built with Angular by Chirag Jain',
-      url: 'https://www.linkedin.com/in/chirag8966/',
-      analyticsEvent: 'click_linkedin_chiragJain',
+      text: 'Built with Angular',
+      url: 'https://angular.dev/',
+      analyticsEvent: 'click_angular_credit',
       analyticsCategory: 'footer',
       analyticsAction: 'click'
     },

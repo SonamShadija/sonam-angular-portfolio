@@ -18,7 +18,7 @@ gtag loads only after window `load` + an idle callback, never on the server, and
 | Event | Params | When |
 |---|---|---|
 | `page_view` | page_location, page_path, page_title, page_referrer, language, theme, landing_path, first_source, first_medium, first_campaign, referrer_host, visitor_type, device_class, viewport | on init and on every SPA navigation (pushState/replaceState/popstate path change) |
-| `section_view` | section_id (banner, about, experience, projects, game, contact), section_order | once per section per visit when it first intersects |
+| `section_view` | section_id (banner, about, experience, projects, contact), section_order | once per section per visit when it first intersects |
 | `section_dwell` | dwell_seconds (`id:sec,...`), top_section | on hide; time with >=50% of section (or half viewport) visible |
 | `scroll_depth` | percent_scrolled (25/50/75/90/100), page_path | once each per page |
 | `engagement` | engagement_time_msec, max_scroll_percent, sections_seen, sections_list, interactions | on visibilitychange hidden / pagehide (deltas) |

@@ -1,15 +1,15 @@
 import { DOCUMENT } from '@angular/common';
 import { Inject, Injectable } from '@angular/core';
 import { Meta, Title } from '@angular/platform-browser';
-import { CAREER_START, yearsOfExperience } from 'src/app/shared/experience';
+
 
 export const SITE = {
-  url: 'https://example.com/',
+  url: 'https://sonamshadija.netlify.app/',
   name: 'Sonam Shadija',
   jobTitle: 'Senior CLM Functional Consultant',
   location: 'Pune, India',
-  image: 'https://example.com/assets/images/og-image.jpg',
-  photo: 'https://example.com/assets/images/me.webp',
+  image: 'https://sonamshadija.netlify.app/assets/images/og-image.jpg',
+  photo: 'https://sonamshadija.netlify.app/assets/images/me.webp',
   email: 'sonamshadija1@gmail.com',
   linkedin: 'https://www.linkedin.com/in/sonamshadija01',
 };
@@ -28,13 +28,12 @@ export class SeoService {
   ) {}
 
   init(): void {
-    const years = yearsOfExperience();
     // SERP-friendly lengths: title ~55 chars (<= 60), description ~140 chars (<= 160).
     const title = `${SITE.name} | ${SITE.jobTitle}`;
     const description =
-      `${SITE.name}, ${SITE.jobTitle}. ${years}+ years in Contract Lifecycle Management and Icertis implementation.`;
+      `${SITE.name}, ${SITE.jobTitle}. 5+ years of Contract Lifecycle Management experience on the Icertis platform.`;
     const shareDescription =
-      `${SITE.jobTitle} with ${years}+ years in Contract Lifecycle Management and Icertis implementation. ` +
+      `${SITE.jobTitle} with 5+ years of Contract Lifecycle Management experience on the Icertis platform. ` +
       `See my experience, work and credentials, and get in touch.`;
 
     this.title.setTitle(title);
@@ -71,7 +70,7 @@ export class SeoService {
     this.setName('twitter:image:alt', title);
 
     this.setCanonical(SITE.url);
-    this.setJsonLd(years);
+    this.setJsonLd();
   }
 
   private setName(name: string, content: string) {
@@ -94,7 +93,7 @@ export class SeoService {
   }
 
   /** schema.org structured data: enables rich results / knowledge-panel signals in Google. */
-  private setJsonLd(years: number) {
+  private setJsonLd() {
     const graph = {
       '@context': 'https://schema.org',
       '@graph': [
@@ -108,7 +107,7 @@ export class SeoService {
           image: SITE.photo,
           email: SITE.email,
           jobTitle: SITE.jobTitle,
-          description: `${SITE.jobTitle} with ${years}+ years of experience (since ${CAREER_START.getFullYear()}) in Contract Lifecycle Management and Icertis implementation.`,
+          description: `${SITE.jobTitle} with 5+ years of Contract Lifecycle Management experience on the Icertis platform.`,
           address: { '@type': 'PostalAddress', addressLocality: 'Pune', addressCountry: 'IN' },
           knowsAbout: ['Contract Lifecycle Management', 'Icertis CLM', 'Icertis AI/ML', 'Contract configuration',
             'Legacy contract data migration', 'Workflow configuration', 'Business rules', 'Clause management',

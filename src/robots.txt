@@ -1,5 +1,5 @@
-# https://example.com
+# https://sonamshadija.netlify.app
 User-agent: *
 Allow: /
 
-Sitemap: https://example.com/sitemap.xml
+Sitemap: https://sonamshadija.netlify.app/sitemap.xml

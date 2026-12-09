@@ -1,0 +1,274 @@
+\documentclass[10pt, letterpaper]{article}
+
+% Packages:
+\usepackage[
+    ignoreheadfoot,
+    top=0.8 cm,
+    bottom=0.6 cm,
+    left=1.9 cm,
+    right=1.9 cm,
+    footskip=1.0 cm,
+]{geometry}
+\usepackage{titlesec}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage[dvipsnames]{xcolor}
+\definecolor{primaryColor}{RGB}{0, 0, 0}
+\usepackage{enumitem}
+\usepackage{fontawesome5}
+\usepackage{amsmath}
+\usepackage[
+    pdftitle={Sonam Shadija - Senior CLM Functional Consultant},
+    pdfauthor={Sonam Shadija},
+    pdfcreator={Sonam Shadija},
+    colorlinks=true,
+    urlcolor=primaryColor
+]{hyperref}
+\usepackage[pscoord]{eso-pic}
+\usepackage{calc}
+\usepackage{bookmark}
+\usepackage{lastpage}
+\usepackage{changepage}
+\usepackage{paracol}
+\usepackage{ifthen}
+\usepackage{needspace}
+\usepackage{iftex}
+\usepackage{ragged2e} % provides \justifying
+
+% Ensure that generated pdf is machine readable / ATS parsable:
+\ifPDFTeX
+    \input{glyphtounicode}
+    \pdfgentounicode=1
+    \usepackage[T1]{fontenc}
+    \usepackage[utf8]{inputenc}
+    \usepackage{lmodern}
+\fi
+
+\usepackage{charter}
+
+% Some settings:
+\raggedright
+\AtBeginEnvironment{adjustwidth}{\partopsep0pt}
+\pagestyle{empty}
+\setcounter{secnumdepth}{0}
+\setlength{\parindent}{0pt}
+\setlength{\topskip}{0pt}
+\setlength{\columnsep}{0.15cm}
+\pagenumbering{gobble}
+
+\titleformat{\section}{\needspace{4\baselineskip}\bfseries\large}{}{0pt}{}[\vspace{1pt}\titlerule]
+
+\titlespacing{\section}{
+    -6pt
+}{
+    0.28 cm
+}{
+    0.17 cm
+}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\small$\bullet$}}$}
+\newenvironment{highlights}{
+    \begin{itemize}[
+        topsep=0.08 cm,
+        parsep=0.06 cm,
+        partopsep=0pt,
+        itemsep=0pt,
+        leftmargin=0 cm + 10pt
+    ]
+}{
+    \end{itemize}
+}
+
+\newenvironment{onecolentry}{
+    \begin{adjustwidth}{
+        0 cm + 0.00001 cm
+    }{
+        0 cm + 0.00001 cm
+    }
+}{
+    \end{adjustwidth}
+}
+
+\newenvironment{twocolentry}[2][]{
+    \onecolentry
+    \def\secondColumn{#2}
+    \setcolumnwidth{\fill, 5.2 cm}
+    \begin{paracol}{2}
+}{
+    \switchcolumn \raggedleft \secondColumn
+    \end{paracol}
+    \endonecolentry
+}
+
+\newenvironment{header}{
+    \setlength{\topsep}{0pt}\par\kern\topsep\centering\linespread{1.5}
+}{
+    \par\kern\topsep
+}
+
+\begin{document}
+
+\newcommand{\AND}{\unskip
+    \cleaders\copy\ANDbox\hskip\wd\ANDbox
+    \ignorespaces
+}
+\newsavebox\ANDbox
+\sbox\ANDbox{$|$}
+
+\begin{header}
+    \fontsize{25 pt}{25 pt}\selectfont Sonam Shadija
+
+    \vspace{1 pt}
+
+    {\large\textbf{Senior CLM Functional Consultant}}
+
+    \vspace{1 pt}
+
+    \normalsize
+    \mbox{Pune, India}%
+    \kern 5.0 pt%
+    \AND%
+    \kern 5.0 pt%
+    \mbox{\href{mailto:sonamshadija1@gmail.com}{sonamshadija1@gmail.com}}%
+    \kern 5.0 pt%
+    \AND%
+    \kern 5.0 pt%
+    \mbox{\href{tel:+917276195574}{+91-7276195574}}%
+    \kern 5.0 pt%
+    \AND%
+    \kern 5.0 pt%
+    \mbox{\href{https://www.linkedin.com/in/sonamshadija01}{linkedin.com/in/sonamshadija01}}%
+\end{header}
+
+\vspace{2 pt - 0.2 cm}
+
+\section{Professional Summary}
+
+\begin{onecolentry}
+    \justifying
+    \textbf{Senior CLM Functional Consultant} with \textbf{6+ years} in Contract Lifecycle Management, including \textbf{5+ years on the Icertis platform}. Delivers implementations end to end: \textbf{requirements, solution design, configuration, testing, go-live and production support}. Holds \textbf{multiple Icertis (ICI) certifications} across AI/ML, architecture, risk, obligations and integrations, and has trained \textbf{six client administrators} to resolve configuration tickets on their own.
+\end{onecolentry}
+
+\section{Skills}
+
+\begin{onecolentry}
+    \textbf{CLM Platform:} Icertis CLM (ICI), Icertis AI/ML, Contract Templates, Clause Management, Workflows, Business Rules, Metadata, Role Action Mapping, Approval Processes.
+\end{onecolentry}
+
+\vspace{0.06 cm}
+\begin{onecolentry}
+    \textbf{Delivery:} Requirements Gathering, Solution Design, UAT \& Regression Testing, Release \& Upgrade Validation, L2/L3 Support, Root-Cause Analysis, SLA Management, Client Training.
+\end{onecolentry}
+
+\vspace{0.06 cm}
+\begin{onecolentry}
+    \textbf{Data \& Integrations:} Legacy Contract Migration, Azure Blob Storage, ICI Architecture, SAP Ariba, DocuSign, Adobe Sign, SQL, MySQL.
+\end{onecolentry}
+
+\vspace{0.06 cm}
+\begin{onecolentry}
+    \textbf{Tools:} Jira, ServiceNow, Salesforce CRM (Revenue Cloud).
+\end{onecolentry}
+
+\section{Experience}
+
+\begin{twocolentry}{
+    Aug 2026 -- Oct 2026
+}
+    \textbf{Consultant, Data \& Integrations}, Assent \textit{-- Pune, India}
+\end{twocolentry}
+
+\vspace{0.1 cm}
+\begin{onecolentry}
+    \begin{highlights}
+        \item Supported \textbf{implementation and data-integration work}, covering requirements gathering, data validation, integration coordination and contract data management.
+        \item Analyzed \textbf{SPNs and Part Numbers} to find duplicate records, inconsistencies and mapping issues, keeping \textbf{metadata accurate and reporting consistent}.
+        \item Worked with clients and \textbf{Product, Engineering and Support teams} to resolve data discrepancies and clarify business rules, tracking each item in \textbf{Jira} through to \textbf{SLA-compliant} closure and post-implementation handover.
+    \end{highlights}
+\end{onecolentry}
+
+\vspace{0.28 cm}
+
+\begin{twocolentry}{
+    Dec 2025 -- Jul 2026
+}
+    \textbf{Software Engineer Specialist}, LTIMindtree \textit{-- Pune, India}
+\end{twocolentry}
+
+\vspace{0.1 cm}
+\begin{onecolentry}
+    \begin{highlights}
+        \item Supported \textbf{application testing, debugging and issue analysis} while building working knowledge of CLM processes, focusing on functional validation and solution quality.
+        \item Gained hands-on exposure to \textbf{Salesforce CRM} configuration and \textbf{Revenue Cloud Advanced} concepts: product configuration, pricing and quote management.
+    \end{highlights}
+\end{onecolentry}
+
+\vspace{0.28 cm}
+
+\begin{twocolentry}{
+    Jun 2020 -- Dec 2025
+}
+    \textbf{Senior Functional Consultant}, Icertis \textit{-- Pune, India}
+\end{twocolentry}
+
+\vspace{0.1 cm}
+\begin{onecolentry}
+    \begin{highlights}
+        \item \textbf{Delivered Icertis CLM implementations} for clients across requirements analysis, process design, configuration, testing and deployment support.
+        \item \textbf{Configured contract templates, clause libraries, workflows, business rules, metadata and approval processes} to each client's needs, with role-based access through \textbf{Role Action Mapping}.
+        \item Applied \textbf{Icertis AI/ML capabilities} for contract analysis and automation of lifecycle processes.
+        \item Contributed to \textbf{legacy contract migration}: data mapping, migration validation, metadata verification and document checks, so repositories stayed accurate after cutover.
+        \item Ran \textbf{L2/L3 production support, enhancements and high-priority escalations} across multiple client accounts, using \textbf{root-cause analysis} to meet SLAs; tracked incidents, defects and change requests in \textbf{Jira and ServiceNow}.
+        \item Supported \textbf{UAT, regression testing, release validation and platform-upgrade testing}.
+        \item \textbf{Enabled six client administrators} to handle configuration tickets independently through a structured \textbf{Crawl--Walk--Run} training programme, and authored \textbf{10+ knowledge base articles}.
+    \end{highlights}
+\end{onecolentry}
+
+\vspace{0.28 cm}
+
+\begin{twocolentry}{
+    Dec 2019 -- May 2020
+}
+    \textbf{Web Developer}, Censitive Creations \textit{-- Pune, India}
+\end{twocolentry}
+
+\vspace{0.1 cm}
+\begin{onecolentry}
+    \begin{highlights}
+        \item Built and maintained website features from business requirements, and handled troubleshooting and updates.
+    \end{highlights}
+\end{onecolentry}
+
+\section{Certifications}
+
+\begin{onecolentry}
+    \begin{highlights}
+        \item \textbf{Icertis (ICI):} AI/ML Practitioner and Functional Professional; Practitioner and Administrator; Functional Architect and Functional Professional; Obligation Management and Sourcing Consultant; Risk Management Consultant; Proposal Management Consultant.
+        \item \textbf{Integrations \& Migration:} SAP Ariba -- ICI Integration; DocuSign and Adobe Sign Integration; Legacy Migration using Azure Blob Storage.
+        \item \textbf{Other:} Salesforce Revenue Cloud Consultant; AIML Foundation.
+    \end{highlights}
+\end{onecolentry}
+
+\section{Education}
+
+\begin{twocolentry}{
+    Jun 2017 -- Apr 2020
+}
+    \textbf{MIT School of Management, Pune}, Master of Computer Applications
+\end{twocolentry}
+
+\vspace{0.12 cm}
+
+\begin{twocolentry}{
+    Jun 2014 -- Apr 2017
+}
+    \textbf{Shivaji University, Kolhapur}, Bachelor of Computer Science
+\end{twocolentry}
+
+\section{Languages}
+
+\begin{onecolentry}
+    English, Hindi, Marathi, Gujarati, Sindhi.
+\end{onecolentry}
+
+\end{document}

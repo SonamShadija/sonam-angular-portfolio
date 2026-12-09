@@ -1,8 +1,8 @@
 {
   "Header.Item1": "About Me",
   "Header.Item2": "Experience",
-  "Header.Item3": "Work",
-  "Header.Item4": "Credentials",
+  "Header.Item3": "CLM Demo",
+  "Header.Item4": "Education",
   "Header.Item5": "Contact",
   "Header.Services": "Services",
   "Header.ThemeToggle": "Dark theme",
@@ -89,94 +89,186 @@
       ]
     }
   ],
-  "FeatureProjects.Title": "Things I've Built & Delivered",
-  "FeatureProjects.Label": "Featured Delivery",
-  "FeatureProjects.Projects": [
+  "ClmDemo.Title": "CLM in Action",
+  "ClmDemo.Intro": "A quick walkthrough of how a contract moves through its lifecycle on a CLM platform like Icertis. Click through the stages.",
+  "ClmDemo.StepLabel": "Stage",
+  "ClmDemo.Prev": "Back",
+  "ClmDemo.Next": "Next",
+  "ClmDemo.MockTitle": "MSA – Acme Supplies Ltd.",
+  "ClmDemo.Stages": [
     {
-      "Title": "Client Administrator Enablement",
-      "Description": "Designed and ran structured training using a Crawl–Walk–Run approach, so six client administrators could handle configuration-related tickets independently. I backed it with 10+ knowledge base articles and knowledge-sharing sessions.",
-      "Technologies": [
-        "Training",
-        "Knowledge Base",
-        "Client Success",
-        "Icertis CLM"
+      "Name": "Request",
+      "Heading": "Intake & request",
+      "Description": "A business user raises a request through a guided form instead of an email thread.",
+      "Points": [
+        "Smart questions pick the right contract type",
+        "Template and clause set selected automatically",
+        "Request routed to the right legal owner"
+      ],
+      "Status": "Requested",
+      "Mock": [
+        {
+          "Key": "Type",
+          "Value": "Master Services Agreement"
+        },
+        {
+          "Key": "Counterparty",
+          "Value": "Acme Supplies Ltd."
+        },
+        {
+          "Key": "Value",
+          "Value": "$480,000"
+        }
       ]
     },
     {
-      "Title": "Legacy Contract Data Migration",
-      "Description": "Worked on moving legacy contracts into Icertis: mapping source data, validating the migration, verifying metadata and checking documents so the repository stayed accurate and consistent after cutover.",
-      "Technologies": [
-        "Data Mapping",
-        "Validation",
-        "Archiving",
-        "Azure Blob Storage"
+      "Name": "Author",
+      "Heading": "Authoring from approved templates",
+      "Description": "The contract is assembled from pre-approved templates and a governed clause library.",
+      "Points": [
+        "Mandatory and optional clauses enforced",
+        "Fallback language ready when terms change",
+        "Metadata captured as the draft is built"
+      ],
+      "Status": "Drafting",
+      "Mock": [
+        {
+          "Key": "Template",
+          "Value": "MSA v4.2"
+        },
+        {
+          "Key": "Clauses",
+          "Value": "18 standard, 2 optional"
+        },
+        {
+          "Key": "Governing law",
+          "Value": "England & Wales"
+        }
       ]
     },
     {
-      "Title": "AI/ML for Contract Management",
-      "Description": "Used Icertis AI/ML capabilities to support intelligent contract management, contract analysis and the automation of contract lifecycle processes for client programs.",
-      "Technologies": [
-        "Icertis AI/ML",
-        "Contract Analysis",
-        "Automation"
-      ]
-    }
-  ],
-  "OtherProjects.Title": "Other Noteworthy Work",
-  "OtherProjects.Subtitle": "Configuration, support and data quality",
-  "OtherProjects.Projects": [
-    {
-      "Title": "Contract Configuration",
-      "Description": "Templates, clause libraries, workflows, business rules, metadata and approval processes shaped to each client's requirements, with role-based access through Role Action Mapping.",
-      "Technologies": [
-        "Templates",
-        "Clauses",
-        "Workflows"
-      ]
-    },
-    {
-      "Title": "Production Support & SLAs",
-      "Description": "L2/L3 support across multiple client accounts: incident and problem management, root-cause analysis, escalations and steady communication with stakeholders.",
-      "Technologies": [
-        "RCA",
-        "Jira",
-        "ServiceNow"
+      "Name": "Review",
+      "Heading": "Negotiation & review",
+      "Description": "Legal and the counterparty redline in one place, with AI flagging risky language.",
+      "Points": [
+        "Version history and side-by-side redlines",
+        "AI highlights deviations from the playbook",
+        "Comments stay attached to the clause"
+      ],
+      "Status": "In review",
+      "Mock": [
+        {
+          "Key": "Deviations",
+          "Value": "3 flagged"
+        },
+        {
+          "Key": "Liability cap",
+          "Value": "Needs approval"
+        },
+        {
+          "Key": "Version",
+          "Value": "v3 (redlined)"
+        }
       ]
     },
     {
-      "Title": "Release & Upgrade Testing",
-      "Description": "UAT, regression testing, release validation and platform upgrade testing to confirm enhancements worked and the application stayed stable.",
-      "Technologies": [
-        "UAT",
-        "Regression",
-        "Releases"
+      "Name": "Approve",
+      "Heading": "Rules-based approvals",
+      "Description": "Workflow rules decide who must approve based on value, risk and region.",
+      "Points": [
+        "Parallel and sequential approval paths",
+        "Escalation if an approver is idle",
+        "Full audit trail of every decision"
+      ],
+      "Status": "Awaiting approval",
+      "Mock": [
+        {
+          "Key": "Legal",
+          "Value": "Approved"
+        },
+        {
+          "Key": "Finance",
+          "Value": "Approved"
+        },
+        {
+          "Key": "VP Procurement",
+          "Value": "Pending"
+        }
       ]
     },
     {
-      "Title": "Part Number Data Quality",
-      "Description": "At Assent, analyzed SPNs and Part Numbers to find duplicates and mapping issues, and worked with Product, Engineering and Support to resolve discrepancies.",
-      "Technologies": [
-        "Data Validation",
-        "Jira",
-        "Integrations"
+      "Name": "Sign",
+      "Heading": "E-signature & execution",
+      "Description": "Approved contracts go out for signature and the executed copy is stored automatically.",
+      "Points": [
+        "Integrated e-signature, no manual uploads",
+        "Executed PDF filed with all metadata",
+        "Repository is searchable instantly"
+      ],
+      "Status": "Executed",
+      "Mock": [
+        {
+          "Key": "Signed by",
+          "Value": "2 of 2 parties"
+        },
+        {
+          "Key": "Effective date",
+          "Value": "01 Jan 2027"
+        },
+        {
+          "Key": "Repository",
+          "Value": "Filed & indexed"
+        }
       ]
     },
     {
-      "Title": "Integrations",
-      "Description": "Certified in ICI integrations with SAP Ariba, DocuSign and Adobe Sign, and familiar with ICI architecture for connecting CLM to surrounding systems.",
-      "Technologies": [
-        "SAP Ariba",
-        "DocuSign",
-        "Adobe Sign"
+      "Name": "Obligations",
+      "Heading": "Obligation tracking",
+      "Description": "Key commitments are extracted and assigned so nothing is missed after signature.",
+      "Points": [
+        "AI extracts dates, SLAs and payment terms",
+        "Owners and reminders assigned automatically",
+        "Dashboards show risk and compliance"
+      ],
+      "Status": "Active",
+      "Mock": [
+        {
+          "Key": "Obligations",
+          "Value": "12 tracked"
+        },
+        {
+          "Key": "Next milestone",
+          "Value": "SLA review in 30 days"
+        },
+        {
+          "Key": "Compliance",
+          "Value": "On track"
+        }
       ]
     },
     {
-      "Title": "Salesforce Revenue Cloud",
-      "Description": "Hands-on exposure to Salesforce CRM configuration and Revenue Cloud Advanced concepts: product configuration, pricing and quote management.",
-      "Technologies": [
-        "Salesforce",
-        "Pricing",
-        "Quotes"
+      "Name": "Renew",
+      "Heading": "Renewal & amendment",
+      "Description": "Alerts surface renewals early so you can renegotiate, amend or exit on your terms.",
+      "Points": [
+        "Renewal alerts 90, 60 and 30 days out",
+        "Amendments follow the same governed flow",
+        "Insights feed the next negotiation"
+      ],
+      "Status": "Renewal due",
+      "Mock": [
+        {
+          "Key": "Term ends",
+          "Value": "31 Dec 2029"
+        },
+        {
+          "Key": "Auto-renew",
+          "Value": "Notice by 30 Sep 2029"
+        },
+        {
+          "Key": "Action",
+          "Value": "Start renewal"
+        }
       ]
     }
   ],
@@ -208,7 +300,7 @@
       "Description": "Hands-on training and knowledge base articles so your administrators can resolve configuration tickets on their own."
     }
   ],
-  "Credentials.Title": "Education & Credentials",
+  "Credentials.Title": "Education",
   "Credentials.EducationLabel": "Education",
   "Credentials.Education": [
     {

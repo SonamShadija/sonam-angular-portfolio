@@ -7,11 +7,11 @@ import { IconComponent } from '../shared/icon/icon.component';
 import { YearsPipe } from '../../shared/experience';
 import { AboutComponent } from './about/about.component';
 import { BannerComponent } from './banner/banner.component';
+import { ClmDemoComponent } from './clm-demo/clm-demo.component';
 import { ContactComponent } from './contact/contact.component';
 import { CredentialsComponent } from './credentials/credentials.component';
 import { HomeComponent } from './home.component';
 import { JobsComponent } from './jobs/jobs.component';
-import { ProjectsComponent } from './projects/projects.component';
 import { ServicesComponent } from './services/services.component';
 
 
@@ -21,7 +21,7 @@ import { ServicesComponent } from './services/services.component';
     BannerComponent,
     AboutComponent,
     JobsComponent,
-    ProjectsComponent,
+    ClmDemoComponent,
     ServicesComponent,
     CredentialsComponent,
     ContactComponent

@@ -1,0 +1,205 @@
+@import "./../../../../variables.scss";
+
+.clm-demo {
+  .clm-intro {
+    max-width: 640px;
+    margin: 0 0 40px;
+    color: $LightSlate;
+  }
+
+  .clm-card {
+    padding: 28px;
+    border: 1px solid rgba(var(--green-rgb), 0.25);
+    border-radius: 8px;
+  }
+
+  .clm-track {
+    display: flex;
+    gap: 6px;
+    margin: 0 0 28px;
+    padding: 0 0 8px;
+    list-style: none;
+    overflow-x: auto;
+
+    li {
+      position: relative;
+      flex: 1 0 96px;
+
+      &::before {
+        content: "";
+        position: absolute;
+        top: 15px;
+        left: -50%;
+        width: 100%;
+        height: 2px;
+        background: rgba(var(--green-rgb), 0.2);
+        z-index: 0;
+      }
+
+      &:first-child::before { display: none; }
+      &.done::before, &.current::before { background: $Green; }
+    }
+
+    button {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      width: 100%;
+      padding: 0;
+      border: 0;
+      background: none;
+      color: $LightSlate;
+      font-size: 13px;
+      cursor: pointer;
+    }
+
+    .clm-dot {
+      display: grid;
+      place-items: center;
+      width: 32px;
+      height: 32px;
+      border: 2px solid rgba(var(--green-rgb), 0.4);
+      border-radius: 50%;
+      background: $Navy;
+      font-size: 13px;
+      transition: all 0.25s ease;
+    }
+
+    li.done .clm-dot { border-color: $Green; color: $Green; }
+    li.current .clm-dot { border-color: $Green; background: $Green; color: $Navy; transform: scale(1.12); }
+    li.current .clm-label { color: $LightestSlate; font-weight: 600; }
+  }
+
+  .clm-panel {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    gap: 32px;
+    animation: clm-fade 0.35s ease;
+
+    &[hidden] { display: none; }
+  }
+
+  .clm-step {
+    margin: 0 0 6px;
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: $Green;
+  }
+
+  .clm-heading {
+    margin: 0 0 12px;
+    font-size: 24px;
+    color: $LightestSlate;
+  }
+
+  .clm-text { margin: 0 0 16px; color: $LightSlate; }
+
+  .clm-points {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+
+    li {
+      position: relative;
+      padding-left: 22px;
+      margin-bottom: 8px;
+      font-size: 15px;
+      color: $LightSlate;
+
+      &::before { content: "▹"; position: absolute; left: 0; color: $Green; }
+    }
+  }
+
+  .clm-mock {
+    align-self: start;
+    padding: 18px;
+    border: 1px solid rgba(var(--green-rgb), 0.3);
+    border-radius: 6px;
+    background: rgba(var(--green-rgb), 0.05);
+    font-size: 14px;
+  }
+
+  .mock-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px;
+  }
+
+  .mock-title { font-weight: 600; color: $LightestSlate; }
+
+  .mock-status {
+    padding: 2px 10px;
+    border: 1px solid $Green;
+    border-radius: 999px;
+    font-size: 12px;
+    color: $Green;
+    white-space: nowrap;
+  }
+
+  .mock-progress {
+    height: 4px;
+    margin-bottom: 14px;
+    border-radius: 2px;
+    background: rgba(var(--green-rgb), 0.15);
+
+    span {
+      display: block;
+      height: 100%;
+      border-radius: 2px;
+      background: $Green;
+      transition: width 0.4s ease;
+    }
+  }
+
+  .mock-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 7px 0;
+    border-top: 1px dashed rgba(var(--green-rgb), 0.2);
+  }
+
+  .mock-key { color: $LightSlate; }
+  .mock-value { color: $LightestSlate; text-align: right; }
+
+  .clm-controls {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 24px;
+  }
+
+  .clm-btn {
+    padding: 8px 18px;
+    border: 1px solid $Green;
+    border-radius: 4px;
+    background: transparent;
+    color: $Green;
+    cursor: pointer;
+    transition: background 0.2s ease;
+
+    &:hover { background: rgba(var(--green-rgb), 0.12); }
+  }
+
+  .clm-btn-primary { background: $Green; color: $Navy; &:hover { background: $Green; opacity: 0.88; } }
+
+  @media (max-width: 767px) {
+    .clm-card { padding: 18px; }
+    .clm-panel { grid-template-columns: 1fr; gap: 20px; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .clm-panel { animation: none; }
+  }
+}
+
+@keyframes clm-fade {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: none; }
+}

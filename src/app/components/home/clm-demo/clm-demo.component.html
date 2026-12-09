@@ -1,0 +1,66 @@
+<!-- Interactive Contract Lifecycle Management walkthrough -->
+<section class="section clm-demo" id="clm-demo">
+  <div class="container">
+    <div class="section-box">
+      <div data-aos="fade-up" data-aos-duration="1000">
+        <h2 class="section-title">
+          <span class="n-section-title">03.</span> {{ "ClmDemo.Title" | translate }}
+        </h2>
+        <p class="clm-intro">{{ "ClmDemo.Intro" | translate }}</p>
+      </div>
+
+      @let stages = 'ClmDemo.Stages' | translate;
+      <div class="clm-card" data-aos="fade-up" data-aos-duration="1000">
+        <ol class="clm-track" role="tablist" aria-orientation="horizontal" (keydown)="onKeydown($event, stages.length)">
+          @for (stage of stages; track stage.Name; let i = $index) {
+            <li role="presentation" [class.done]="i < active()" [class.current]="i === active()">
+              <button type="button" role="tab" [id]="'clm-tab-' + i"
+                      [attr.aria-selected]="i === active()" [attr.aria-controls]="'clm-panel-' + i"
+                      [attr.tabindex]="i === active() ? 0 : -1" (click)="select(i)">
+                <span class="clm-dot">{{ i + 1 }}</span>
+                <span class="clm-label">{{ stage.Name }}</span>
+              </button>
+            </li>
+          }
+        </ol>
+
+        <div class="clm-body">
+          @for (stage of stages; track stage.Name; let i = $index) {
+            <div class="clm-panel" role="tabpanel" [id]="'clm-panel-' + i" [attr.aria-labelledby]="'clm-tab-' + i"
+                 [hidden]="i !== active()">
+              <div class="clm-copy">
+                <p class="clm-step">{{ "ClmDemo.StepLabel" | translate }} {{ i + 1 }} / {{ stages.length }}</p>
+                <h3 class="clm-heading">{{ stage.Heading }}</h3>
+                <p class="clm-text">{{ stage.Description }}</p>
+                <ul class="clm-points">
+                  @for (point of stage.Points; track point) {
+                    <li>{{ point }}</li>
+                  }
+                </ul>
+              </div>
+
+              <div class="clm-mock" aria-hidden="true">
+                <div class="mock-head">
+                  <span class="mock-title">{{ "ClmDemo.MockTitle" | translate }}</span>
+                  <span class="mock-status">{{ stage.Status }}</span>
+                </div>
+                <div class="mock-progress"><span [style.width.%]="((i + 1) / stages.length) * 100"></span></div>
+                @for (row of stage.Mock; track row.Key) {
+                  <div class="mock-row">
+                    <span class="mock-key">{{ row.Key }}</span>
+                    <span class="mock-value">{{ row.Value }}</span>
+                  </div>
+                }
+              </div>
+            </div>
+          }
+        </div>
+
+        <div class="clm-controls">
+          <button type="button" class="clm-btn" (click)="step(-1, stages.length)">&larr; {{ "ClmDemo.Prev" | translate }}</button>
+          <button type="button" class="clm-btn clm-btn-primary" (click)="step(1, stages.length)">{{ "ClmDemo.Next" | translate }} &rarr;</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

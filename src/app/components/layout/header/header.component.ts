@@ -48,8 +48,8 @@ export class HeaderComponent implements OnInit {
     {
       number: '03.',
       translationKey: 'Header.Item3',
-      scrollTarget: 'proyects',
-      analyticsEvent: 'click_jobs'
+      scrollTarget: 'clm-demo',
+      analyticsEvent: 'click_clm_demo'
     },
     {
       number: '04.',

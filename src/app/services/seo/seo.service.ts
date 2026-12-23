@@ -9,7 +9,7 @@ export const SITE = {
   jobTitle: 'Senior CLM Functional Consultant',
   location: 'Pune, India',
   image: 'https://sonamshadija.netlify.app/assets/images/og-image.jpg',
-  photo: 'https://sonamshadija.netlify.app/assets/images/me.webp',
+  photo: 'https://sonamshadija.netlify.app/assets/images/me.jpg',
   email: 'sonamshadija1@gmail.com',
   linkedin: 'https://www.linkedin.com/in/sonamshadija01',
 };
